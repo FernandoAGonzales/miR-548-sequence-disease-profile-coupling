@@ -1,5 +1,5 @@
 {
-  "status": "GITHUB_REVISION_BRANCH_PREPARED_FOR_RELEASE",
+  "status": "RELEASE_PUBLISHED_POST_DEPOSIT_DOCUMENTATION_UPDATE",
   "verified_evidence_counts": {
     "S1_Clinical_atlas": 56,
     "S1_Within_disease": 17,
@@ -33,11 +33,10 @@
   ],
   "remaining_checks": [
     "End-to-end workflow verification and missing input handling",
-    "Editor authorization for refs 64 and 132",
-    "Publication of release and version-specific DOI"
+    "Editor authorization for refs 64 and 132"
   ],
   "public_repository_modified": true,
-  "zenodo_modified": false,
+  "zenodo_modified": true,
   "figure_hashes_matched_in_prior_candidate": [
     "4",
     "5A",
@@ -72,5 +71,12 @@
     "source_registers_and_workflow_files_preserved": true,
     "scientific_recalculation": false
   },
-  "licensing": "MIT for original software; CC BY 4.0 for original author-created research data, results and analytical figures, subject to rights held; third-party materials retain original terms"
+  "licensing": "MIT for original software; CC BY 4.0 for original author-created research data, results and analytical figures, subject to rights held; third-party materials retain original terms",
+  "published_archive": {
+    "tag": "v2.0.0-revision",
+    "commit": "8a13d0f5975ddd1a41f8ee4e534b2cef657c2ba8",
+    "doi": "10.5281/zenodo.24759616",
+    "publication_date": "2026-12-02",
+    "verification": "Published Zenodo record and archive commit confirmed from user-provided record PDF and screenshots; final license metadata not independently retrieved."
+  }
 }

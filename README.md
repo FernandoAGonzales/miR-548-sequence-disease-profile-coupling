@@ -2,7 +2,7 @@
 
 **Version 2.0.0 — research data and computational workflows accompanying the revised manuscript (Biomolecules 4632895).**
 
-The planned release tag is `v2.0.0-revision`. The original submission remains available at [v1.0.1-submission](https://github.com/FernandoAGonzales/miR-548-sequence-disease-profile-coupling/releases/tag/v1.0.1-submission), archived at [10.5281/zenodo.23048837](https://doi.org/10.5281/zenodo.23048837). That DOI identifies the original snapshot, not this revision. A new version-specific Zenodo DOI will identify this revision.
+The published release is [v2.0.0-revision](https://github.com/FernandoAGonzales/miR-548-sequence-disease-profile-coupling/releases/tag/v2.0.0-revision), archived on December 2, 2026 at [DOI 10.5281/zenodo.24759616](https://doi.org/10.5281/zenodo.24759616). The original submission remains available at [v1.0.1-submission](https://github.com/FernandoAGonzales/miR-548-sequence-disease-profile-coupling/releases/tag/v1.0.1-submission), archived at [10.5281/zenodo.23048837](https://doi.org/10.5281/zenodo.23048837). That DOI identifies the original snapshot, not this revision. The version-specific DOI above identifies the exact archived revision.
 
 ## Start here
 
@@ -29,7 +29,7 @@ This package includes the six final analytical panels for Figures 4, 5A, 5B, 6, 
 
 Source resources: miRBase release 23.1 (https://www.mirbase.org/), MONDO release 2026-10-06 (https://mondo.monarchinitiative.org/), TCGA-THCA via the NCI GDC (https://portal.gdc.cancer.gov/). Cite the original providers and literature as appropriate. The scope of this release is computational data, code and final original analytical plots, not third-party publication artwork.
 
-The paired TCGA statistical check was previously reproduced from processed inputs; raw files were not rehashed here. Some visualization workflows require local graphics or projects excluded from this package, and the complete pipeline has not been retested. The original release and its DOI remain unchanged. A new version-specific Zenodo DOI is pending.
+The paired TCGA statistical check was previously reproduced from processed inputs; raw files were not rehashed here. Some visualization workflows require local graphics or projects excluded from this package, and the complete pipeline has not been retested. The original release and its DOI remain unchanged. The published archive and its tag remain fixed; this branch includes post-deposit citation-documentation updates only.
 
 ## Licensing
 
