@@ -1,7 +1,5 @@
-# Draft metadata; version, DOI and release date must be confirmed before publication.
 cff-version: 1.2.0
-message: Please cite the revision release and its version-specific Zenodo DOI when
-  available.
+message: Please cite this research dataset and software using the version-specific Zenodo DOI when assigned.
 title: Mature-Sequence Diversity and Literature-Curated Disease Associations of the
   Human miR-548 Family
 authors:
@@ -25,7 +23,7 @@ authors:
   given-names: Eduardo M.
 - family-names: Gonzales-Zubiate
   given-names: Fernando A.
-version: 2.0.0-revision
+version: '2.0.0'
 repository-code: https://github.com/FernandoAGonzales/miR-548-sequence-disease-profile-coupling
 url: https://github.com/FernandoAGonzales/miR-548-sequence-disease-profile-coupling
 keywords:

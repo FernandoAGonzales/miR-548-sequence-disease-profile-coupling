@@ -1,8 +1,8 @@
 # Mature-Sequence Diversity and Literature-Curated Disease Associations of the Human miR-548 Family
 
-**Revision candidate — revised manuscript (Biomolecules 4632895). Not a published release.**
+**Version 2.0.0 — research data and computational workflows accompanying the revised manuscript (Biomolecules 4632895).**
 
-This repository update is proposed for tag `v2.0.0-revision`. The original submission remains available at [v1.0.1-submission](https://github.com/FernandoAGonzales/miR-548-sequence-disease-profile-coupling/releases/tag/v1.0.1-submission), archived at [10.5281/zenodo.23048837](https://doi.org/10.5281/zenodo.23048837). That DOI identifies the original snapshot, not this revision. A new version-specific DOI is pending.
+The planned release tag is `v2.0.0-revision`. The original submission remains available at [v1.0.1-submission](https://github.com/FernandoAGonzales/miR-548-sequence-disease-profile-coupling/releases/tag/v1.0.1-submission), archived at [10.5281/zenodo.23048837](https://doi.org/10.5281/zenodo.23048837). That DOI identifies the original snapshot, not this revision. A new version-specific Zenodo DOI will identify this revision.
 
 ## Start here
 
@@ -29,4 +29,8 @@ This package includes the six final analytical panels for Figures 4, 5A, 5B, 6, 
 
 Source resources: miRBase release 23.1 (https://www.mirbase.org/), MONDO release 2026-10-06 (https://mondo.monarchinitiative.org/), TCGA-THCA via the NCI GDC (https://portal.gdc.cancer.gov/). Cite the original providers and literature as appropriate. The scope of this release is computational data, code and final original analytical plots, not third-party publication artwork.
 
-The paired TCGA statistical check was previously reproduced from processed inputs; raw files were not rehashed here. Some visualization workflows require local graphics or projects excluded from this package, and the complete pipeline has not been retested. The original release and its DOI remain unchanged. A new version-specific DOI is pending.
+The paired TCGA statistical check was previously reproduced from processed inputs; raw files were not rehashed here. Some visualization workflows require local graphics or projects excluded from this package, and the complete pipeline has not been retested. The original release and its DOI remain unchanged. A new version-specific Zenodo DOI is pending.
+
+## Licensing
+
+Original software and associated software documentation: [MIT](LICENSE). Original author-created curated datasets, derived results and analytical figures: [CC BY 4.0](LICENSE-DATA.md), to the extent the authors hold the rights. Third-party materials remain subject to their original terms. See [licensing scope](LICENSE-DATA.md).

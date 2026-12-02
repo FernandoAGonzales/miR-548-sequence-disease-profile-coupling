@@ -1,5 +1,5 @@
 {
-  "status": "LOCAL_CANDIDATE_NOT_PUBLISHED",
+  "status": "GITHUB_REVISION_BRANCH_PREPARED_FOR_RELEASE",
   "verified_evidence_counts": {
     "S1_Clinical_atlas": 56,
     "S1_Within_disease": 17,
@@ -34,9 +34,9 @@
   "remaining_checks": [
     "End-to-end workflow verification and missing input handling",
     "Editor authorization for refs 64 and 132",
-    "Final release metadata and version-specific DOI"
+    "Publication of release and version-specific DOI"
   ],
-  "public_repository_modified": false,
+  "public_repository_modified": true,
   "zenodo_modified": false,
   "figure_hashes_matched_in_prior_candidate": [
     "4",
@@ -71,5 +71,6 @@
     ],
     "source_registers_and_workflow_files_preserved": true,
     "scientific_recalculation": false
-  }
+  },
+  "licensing": "MIT for original software; CC BY 4.0 for original author-created research data, results and analytical figures, subject to rights held; third-party materials retain original terms"
 }
