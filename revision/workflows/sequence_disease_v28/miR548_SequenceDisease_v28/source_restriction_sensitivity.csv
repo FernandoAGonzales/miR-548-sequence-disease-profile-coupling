@@ -1,0 +1,7 @@
+Scenario,Tier,Resolution,Removed_edges,Removed_rows,Tips,Pairs,Rho,P,BH_q_6
+Remove shared Son cohort,Expanded,Broad,4,5; 9; 21; 149,25,300,-0.25678178764603043,0.0392,0.21749999999999997
+Remove shared Son cohort,Expanded,Phenotype,4,5; 9; 21; 149,25,300,-0.08908581438547554,0.3384,0.5075999999999999
+Remove deferred queue rows,Qualified,Broad,3,18; 48; 85,17,136,-0.20486253811279526,0.2193,0.43859999999999993
+Remove deferred queue rows,Qualified,Phenotype,3,18; 48; 85,17,136,0.06907009008395831,0.5591,0.5591
+Remove deferred queue rows,Expanded,Broad,8,5; 9; 16; 18; 21; 48; 85; 149,23,253,-0.24397673684048843,0.0725,0.21749999999999997
+Remove deferred queue rows,Expanded,Phenotype,8,5; 9; 16; 18; 21; 48; 85; 149,23,253,-0.07156354896025939,0.4736,0.5591

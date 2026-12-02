@@ -1,0 +1,16 @@
+> Release scope: this historical checkpoint documents the original workflow. Historical rendered graphics, editable graphic projects and direct third-party downloads are not distributed; the final manuscript analytical panels are provided separately in revision/Figures/. References to such files describe local workflow prerequisites or outputs.
+
+# Phase IX-C phylogenetic consolidation
+
+Reproduce using `python miR548_phylogenetic_consolidation/consolidate.py . miR548_phylogenetic_consolidation` from the extracted archive root (Biopython and artifact_tool required). Source paths and SHA256 hashes in Source_manifest.csv. Original exports are unchanged; repaired consensus copies are retained alongside originals.
+
+
+## 2026-11-28 — Phase IX-C: independent phylogenetic consolidation
+
+Recomputed from supplied mature.fa, all six MEGA FASTAs, 12 model-selection workbooks (288 model evaluations), 12 original/exploratory trees and their captions, and eight repaired consensus exports. All tree identifiers match corresponding aligned FASTA; all eight repaired consensus trees contain exactly the original-tree splits with bootstrap ≥50% and corresponding support. 21 pairwise unrooted RF comparisons are reported both with all edges and with strictly positive-length internal edges. Newick support fractions were converted to percentages.
+
+Primary Figure 5: all_unique_105_ML_T92_AllSites_SPR5_NJ_BS2000_Original.nwk; 105 distinct mature sequences, 43 positions, T92 uniform rates, NJ starting tree, SPR5 per recorded protocol, 2,000 replicates, lnL −717.16, 4/102 splits ≥50%, mean bootstrap 10.294%, 51 zero-length internal and 45 zero-length terminal branches. Combined SPR with and without bootstrap shares all 51 positive-length internal splits (positive-only RF=0), versus normalized all-split RF=0.196078. NNI vs optimized full combined RF=0.813725 (positive-only=0.647059). Major arm-associated split: 71.40% support, 103/105 arm agreement. Exceptions confirmed by exact sequence matching: SEQ054 hsa-miR-548f-2-5p MIMAT0061369 (6/21 residues retained at 80% coverage); SEQ102 hsa-miR-548q-3p MIMAT0061370 (17/18). No precursor structural claims independently revalidated in this phase.
+
+Provenance caveat: original 3p NNI saved caption is consensus-only; lnL −305.73 is from previous recorded result rather than saved caption. SPR/NNI heuristic levels are from recorded configuration, not explicit in captions; MEGA sessions were not rerun. Accidental file named 3p_unique_51_ML_T92I_AllSites_SPR5_NJ_NoBootstrap.nwk contains 105 combined sequences (T92+I); corresponding (1) file is the intended 51-tip run. Absolute lnL values across different site subsets are not comparable. No evidence of a global optimum or of evolutionary direction from this unrooted tree.
+
+Workbook: miR548_phylogenetic_consolidation/miR548_Phylogenetic_Supplement_S4-S7.xlsx, with CSV exports, source SHA256 manifest and consolidate.py. Supplementary numbering provisional. Next: verify clinical evidence data and construct qualified/expanded disease association matrices mapped to the 105 combined sequence identifiers, without conflating identical-sequence accessions with evidence for each locus. Then construct Figure 5. No new MEGA work required.

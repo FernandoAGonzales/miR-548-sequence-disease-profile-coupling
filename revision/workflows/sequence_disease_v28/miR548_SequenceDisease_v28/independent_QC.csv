@@ -1,0 +1,9 @@
+Tier,Resolution,Matrix_rebuilt_from_edges,Spearman_independent_check
+Qualified,Broad,True,True
+Qualified,Phenotype,True,True
+Qualified,MONDO exact,True,True
+Qualified,MONDO anchor,True,True
+Expanded,Broad,True,True
+Expanded,Phenotype,True,True
+Expanded,MONDO exact,True,True
+Expanded,MONDO anchor,True,True

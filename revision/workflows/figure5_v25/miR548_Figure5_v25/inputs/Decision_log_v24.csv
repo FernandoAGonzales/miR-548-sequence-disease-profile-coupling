@@ -1,0 +1,16 @@
+Physical row,Decision,Rationale
+3,Outside both presence matrices,Chen 2020: prognostic comparison among locally advanced gastric cancer patients; not disease presence. Retain in within-disease ledger.
+76,Outside both presence matrices,Souza 2021: self-healed versus active leishmaniasis; no supported disease-versus-healthy contrast for this miRNA. Retain disease-state and functional evidence.
+43,Outside both presence matrices,Duan and Qiu 2022: Fig. 3B labels miR-1270/gastric cancer; miRNA-specific CRC clinical comparison not verified. Retain separate mechanistic audit.
+17,Retain qualified; generalize phenotype,"Recovered audit supports EC versus control, not specificity of obesity-stratified clinical comparison."
+59,Split OC and EC contexts; same study,Both contrasts supported by prior source audit; no independent study or target inflation. Current sequence transfer conditional.
+52,Conditional only (component 52),Seed changed between historical and current reference; no current-guide verification in recovered registry. Uniform rule before outcome testing.
+53,Conditional only (component 53),Seed changed between historical and current reference; no current-guide verification in recovered registry. Uniform rule before outcome testing.
+56,Conditional only (component 56),Seed changed between historical and current reference; no current-guide verification in recovered registry. Uniform rule before outcome testing.
+57,Conditional only (component 57A),Seed changed between historical and current reference; no current-guide verification in recovered registry. Uniform rule before outcome testing.
+59,Conditional only (component 59-OC),Seed changed between historical and current reference; no current-guide verification in recovered registry. Uniform rule before outcome testing.
+59,Conditional only (component 59-EC),Seed changed between historical and current reference; no current-guide verification in recovered registry. Uniform rule before outcome testing.
+141,"Two conditional disease contexts, shared controls",Prior source audit establishes separate SCC and AC comparisons; exact mature assay unresolved and precursor-based assignment; keep in expanded only.
+84,Retain qualified; correct provenance,Petrick clinical contrast confirmed in recovered audit; Hummel not clinical.
+46,Separate qualified and conditional source components,46A NST supports breast cancer anchor; 46B stage I benign comparator exploratory; preserve contrast and separate provenance.
+55,Retain conditional osteosarcoma; specify sources,55A mixed-neoplasm cohort excluded from osteosarcoma-specific matrix; existing citation pair is 55B/C.

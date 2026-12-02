@@ -1,0 +1,33 @@
+{
+  "master": "revised manuscript",
+  "evidence_counts": {
+    "S1_Clinical_atlas": 56,
+    "S1_Within_disease": 17,
+    "S2_Source_adjudications": 178,
+    "S3_Interaction_registry": 111,
+    "Table1_reporter_candidates": 31,
+    "Table1_historical_guide": 7,
+    "Supplementary_bibliography": 165,
+    "Excluded_references": 6
+  },
+  "figure_sha256": {
+    "1": "b08023d1bfd657a4cc43c82a2c7ade1fe5c5d2edd81135f9fb7a762400b650b8",
+    "2": "53e34ae275432cc0d6c22e3b8994ddb64e199db56ba13c1afec30a2d801d2103",
+    "3": "8ba060b1678a6decaef4ba2b8a555c97bd069f751a7aa36799d10f0b7b62fc86",
+    "4": "a6d58157d6d3a0628cc0697f1135fd14351b6bdc432c008cfe22566213e8ac66",
+    "5A": "3a972fff5ba019dee2af7fb15cdcba38a5fa026025766c17d5158f75e8cb6185",
+    "5B": "c39e274d827d1a643064f44b333ce299436463ee94e299e6028b82da2b58538e",
+    "6": "70ed03ff92d4fca38a5e0e39edcc08948fa07999a8fa57a3679ea5f9fc6cf969",
+    "7": "87162c1a41c719f66a57572189aaa1ea3dc17e9e472fa68e73dfd2a4258fd480",
+    "8": "a09d4e58653fd30b2dc57cdc0c3ff1e20b80dc39d76d94f7f8ae04dc6675ac81"
+  },
+  "tcga_manifest_rows": 573,
+  "tcga_matching_file_ids": true,
+  "tcga_recorded_md5_pass": 573,
+  "tcga_raw_files_rehashed_here": false,
+  "tcga_pairs": 59,
+  "tcga_paired_statistics_check": "PASS: all 8 archived statistics rows reproduced within numerical tolerance",
+  "full_pipeline_retested": false,
+  "repository_modified": false,
+  "zenodo_modified": false
+}

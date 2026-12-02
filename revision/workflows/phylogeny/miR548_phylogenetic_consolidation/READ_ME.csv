@@ -1,0 +1,16 @@
+Topic,Definition / decision
+Purpose,Provisional S4–S7 phylogenetic consolidation; primary Figure 5 is all_SPR_full.
+Inputs,Frozen supplied mature.fa and six MEGA aligned FASTAs; no new database retrieval.
+Model selection,BIC is ranked within each dataset and site treatment. 12 runs × 24 models. AICc may favor other models.
+3p original NNI lnL,"The saved caption is consensus-only; −305.73 comes from the prior recorded result (revision notes v18), not the original caption."
+Likelihood,"Only compare same dataset, retained sites and model. Model-selection likelihood need not equal final tree-search likelihood."
+Search provenance,NNI and SPR5 settings are from recorded workflow; not explicitly in MEGA captions. No MTS execution performed.
+Bootstrap scale,"Newick internal labels are proportions (0–1); converted to percent. Missing values are blank, not zero."
+Split definition,"Unrooted nontrivial bipartitions; canonical smaller side, lexicographic tie-break. Zero-length branches are counted separately."
+RF,Symmetric difference of split sets divided by total splits. Positive-only RF uses strictly positive branch lengths; denominator is sum of positive split counts.
+Consensus,Previously repaired copies retained; match to original tree splits and support verified independently; raw malformed exports retained.
+Accidental run,"3p...SPR5_NJ_NoBootstrap without (1) is actually 105 tips, T92+I; (1) is intended 51-tip run."
+Supported split table,"Blank means split absent from displayed tree or run not performed, not zero support. Only splits reaching ≥50% in at least one bootstrap reconstruction listed."
+Arm exceptions,Mature-sequence placements do not prove arm switching or annotation errors. No precursor structural claims revalidated in this step.
+Limitations,"Short alignments, extensive missing data, numerous zero branches and low support limit phylogenetic resolution. All-sites means no column deletion, not full occupancy."
+Scope,No clinical matrix or Figure 5 graphic generated yet. Supplementary numbering remains provisional.

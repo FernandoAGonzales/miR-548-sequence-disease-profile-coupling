@@ -1,0 +1,3 @@
+Combined ID,Name,MIMAT,Annotated arm,Group enriched arm,Mature RNA,Seed,Length,Residues retained 80%
+release23.1_all_SEQ054,hsa-miR-548f-2-5p,MIMAT0061369,5p,3p,AUUACUUUUAAUGGCAAAAAC,UUACUUU,21,6
+release23.1_all_SEQ102,hsa-miR-548q-3p,MIMAT0061370,3p,5p,UAAAAGUAAUGGCAAAAA,AAAAGUA,18,17

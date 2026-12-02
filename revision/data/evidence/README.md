@@ -1,0 +1,5 @@
+# Clinical and molecular evidence: provenance records
+
+The publication-facing supplementary tables are provided in `../../../Supplementary_Data/` (S1–S3). This directory preserves the complete source evidence records, including historical crosswalk fields, assessment notes, and component identifiers. Current article reference numbers are stored in the original field labelled `v56 bibliography number(s) — explicit identifier match`. Earlier fields are provenance only.
+
+The clinical evidence comprises 27 qualified and 56 expanded sequence–phenotype associations and 17 within-disease records. The molecular inventory contains 111 records, including 51 qualified reporter-level candidates (38 host mRNA, including seven historical-guide interactions; 12 other RNA; one allele-specific). Reported reporter activity is not independent proof of endogenous binding. The bibliographic register contains 165 retained and six excluded candidates. Bibliographic inclusion does not establish analytical eligibility.

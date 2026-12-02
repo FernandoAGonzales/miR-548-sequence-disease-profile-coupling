@@ -1,0 +1,75 @@
+     Tier   Resolution  Tips  Arm3p  Arm5p  Columns  Positive_cells  Distinct_profiles  Pairs  No_overlap  Identical_profiles  Mean_Jaccard
+Qualified        Broad    18      7     11        4              21                  6    153          55                  58      0.493464
+Qualified    Phenotype    18      7     11       21              27                 18    153         143                   0      0.979085
+Qualified  MONDO exact    17      7     10       18              24                 17    136         126                   0      0.971814
+Qualified MONDO anchor    18      7     11       21              27                 18    153         143                   0      0.979085
+ Expanded        Broad    29     10     19        4              39                  7    406         146                 111      0.570402
+ Expanded    Phenotype    29     10     19       36              56                 25    406         368                   7      0.964189
+ Expanded  MONDO exact    20      8     12       25              42                 19    190         158                   1      0.948887
+ Expanded MONDO anchor    29     10     19       34              56                 25    406         365                   7      0.962400
+     Tier   Resolution    Metric  Permutation       Rho      P  BH_q_24
+Qualified        Broad      Edit Unrestricted -0.207700 0.1532 0.824073
+Qualified        Broad      Edit   Within arm -0.207700 0.0613 0.490400
+Qualified        Broad      Seed Unrestricted -0.117677 0.4546 0.896492
+Qualified        Broad      Seed   Within arm -0.117677 0.4351 0.803262
+Qualified        Broad Patristic Unrestricted -0.079644 0.4856 0.896492
+Qualified        Broad Patristic   Within arm -0.079644 0.3816 0.763200
+Qualified    Phenotype      Edit Unrestricted  0.056123 0.6180 0.901900
+Qualified    Phenotype      Edit   Within arm  0.056123 0.6453 0.883722
+Qualified    Phenotype      Seed Unrestricted  0.100324 0.3777 0.824073
+Qualified    Phenotype      Seed   Within arm  0.100324 0.2876 0.763200
+Qualified    Phenotype Patristic Unrestricted  0.012358 0.9019 0.901900
+Qualified    Phenotype Patristic   Within arm  0.012358 0.8194 0.883722
+Qualified  MONDO exact      Edit Unrestricted  0.070786 0.5635 0.901900
+Qualified  MONDO exact      Edit   Within arm  0.070786 0.5923 0.883722
+Qualified  MONDO exact      Seed Unrestricted  0.121046 0.3129 0.824073
+Qualified  MONDO exact      Seed   Within arm  0.121046 0.2361 0.763200
+Qualified  MONDO exact Patristic Unrestricted  0.015066 0.8782 0.901900
+Qualified  MONDO exact Patristic   Within arm  0.015066 0.7740 0.883722
+Qualified MONDO anchor      Edit Unrestricted  0.056123 0.6180 0.901900
+Qualified MONDO anchor      Edit   Within arm  0.056123 0.6453 0.883722
+Qualified MONDO anchor      Seed Unrestricted  0.100324 0.3777 0.824073
+Qualified MONDO anchor      Seed   Within arm  0.100324 0.2876 0.763200
+Qualified MONDO anchor Patristic Unrestricted  0.012358 0.9019 0.901900
+Qualified MONDO anchor Patristic   Within arm  0.012358 0.8194 0.883722
+ Expanded        Broad      Edit Unrestricted -0.182950 0.0380 0.577200
+ Expanded        Broad      Edit   Within arm -0.182950 0.0053 0.127200
+ Expanded        Broad      Seed Unrestricted -0.169046 0.0481 0.577200
+ Expanded        Broad      Seed   Within arm -0.169046 0.0235 0.282000
+ Expanded        Broad Patristic Unrestricted -0.094648 0.1838 0.824073
+ Expanded        Broad Patristic   Within arm -0.094648 0.2398 0.763200
+ Expanded    Phenotype      Edit Unrestricted -0.084757 0.2316 0.824073
+ Expanded    Phenotype      Edit   Within arm -0.084757 0.2474 0.763200
+ Expanded    Phenotype      Seed Unrestricted -0.070628 0.3137 0.824073
+ Expanded    Phenotype      Seed   Within arm -0.070628 0.3703 0.763200
+ Expanded    Phenotype Patristic Unrestricted -0.022489 0.7057 0.901900
+ Expanded    Phenotype Patristic   Within arm -0.022489 0.8469 0.883722
+ Expanded  MONDO exact      Edit Unrestricted -0.034182 0.7457 0.901900
+ Expanded  MONDO exact      Edit   Within arm -0.034182 0.7187 0.883722
+ Expanded  MONDO exact      Seed Unrestricted -0.019994 0.8462 0.901900
+ Expanded  MONDO exact      Seed   Within arm -0.019994 0.8114 0.883722
+ Expanded  MONDO exact Patristic Unrestricted  0.037396 0.6481 0.901900
+ Expanded  MONDO exact Patristic   Within arm  0.037396 0.5058 0.867086
+ Expanded MONDO anchor      Edit Unrestricted -0.078440 0.2574 0.824073
+ Expanded MONDO anchor      Edit   Within arm -0.078440 0.2975 0.763200
+ Expanded MONDO anchor      Seed Unrestricted -0.071106 0.2938 0.824073
+ Expanded MONDO anchor      Seed   Within arm -0.071106 0.3803 0.763200
+ Expanded MONDO anchor Patristic Unrestricted -0.015793 0.7876 0.901900
+ Expanded MONDO anchor Patristic   Within arm -0.015793 0.9200 0.920000
+     Tier Resolution       Reference  Tips  Pairs       Rho      P Excluded   BH_q_8
+Qualified      Broad      Historical    18    153 -0.215750 0.1296          0.306400
+Qualified      Broad Current matched    18    153 -0.207700 0.1532          0.306400
+Qualified  Phenotype      Historical    18    153  0.056330 0.6128          0.618000
+Qualified  Phenotype Current matched    18    153  0.056123 0.6180          0.618000
+ Expanded      Broad      Historical    29    406 -0.153666 0.0567          0.226800
+ Expanded      Broad Current matched    29    406 -0.182950 0.0380          0.226800
+ Expanded  Phenotype      Historical    29    406 -0.059177 0.3817          0.508933
+ Expanded  Phenotype Current matched    29    406 -0.084757 0.2316          0.370560
+max abs rho 0.20769990648003916
+                  Scenario      Tier Resolution  Removed_edges                  Removed_rows  Tips  Pairs       Rho      P  BH_q_6
+  Remove shared Son cohort  Expanded      Broad              4                 5; 9; 21; 149    25    300 -0.256782 0.0392  0.2175
+  Remove shared Son cohort  Expanded  Phenotype              4                 5; 9; 21; 149    25    300 -0.089086 0.3384  0.5076
+Remove deferred queue rows Qualified      Broad              3                    18; 48; 85    17    136 -0.204863 0.2193  0.4386
+Remove deferred queue rows Qualified  Phenotype              3                    18; 48; 85    17    136  0.069070 0.5591  0.5591
+Remove deferred queue rows  Expanded      Broad              8 5; 9; 16; 18; 21; 48; 85; 149    23    253 -0.243977 0.0725  0.2175
+Remove deferred queue rows  Expanded  Phenotype              8 5; 9; 16; 18; 21; 48; 85; 149    23    253 -0.071564 0.4736  0.5591

@@ -1,0 +1,13 @@
+Dataset,Sites,Best BIC model,BIC,AICc,lnL,Runner-up,ΔBIC runner-up,Best AICc model,Source workbook
+3p_accessions,AllSites,K2+I,1376.9938646906,881.520916525504,-323.831197812591,T92+I,1.4010950901299566,T92+I,3p_accessions_  _ModelSelection_AllSites.xlsx
+3p_accessions,PartialDeletion80,T92,1255.01958536424,764.870648302204,-264.957745675766,K2,0.7304562572901432,T92,3p_accessions_  _ModelSelection_PartialDeletion80.xlsx
+3p_unique,AllSites,T92+I,1299.3476035695,827.708568812959,-299.566565108234,K2+I,1.7347383847500168,T92+I,3p_unique_51_ModelSelection_AllSites.xlsx
+3p_unique,PartialDeletion80,T92,1223.15196868977,755.87243657266,-264.901171557358,K2,0.6406250684899533,T92,3p_unique_51_ModelSelection_PartialDeletion80.xlsx
+5p_accessions,AllSites,K2+I,1531.58233317055,970.229659007906,-354.486004232482,T92+I,3.7215176591898853,GTR+I,5p_accessions_59_ModelSelection_AllSites.xlsx
+5p_accessions,PartialDeletion80,T92,1328.69045999617,777.829775691321,-257.16488784566,K2,0.7709298388101615,GTR,5p_accessions_59_ModelSelection_PartialDeletion80.xlsx
+5p_unique,AllSites,K2+I,1451.25328574497,948.027924173347,-354.48033952702,T92+I,3.59599990075003,GTR+I,5p_unique_54_ModelSelection_AllSites.xlsx
+5p_unique,PartialDeletion80,K2,1251.03389876763,761.873857975529,-261.624722414994,T92,1.6260786995799208,T92,5p_unique_54_ModelSelection_PartialDeletion80.xlsx
+all_accessions,AllSites,T92,3141.93871186578,1920.09418118256,-711.983367560674,K2,2.4391314795198014,T92,all_accessions_112_ModelSelection_AllSites.xlsx
+all_accessions,PartialDeletion80,K2,2748.59823117039,1560.48985375371,-530.432567326291,T92,0.7504757036899719,T92,all_accessions_112_ModelSelection_PartialDeletion80.xlsx
+all_unique,AllSites,T92,3099.3294837377,1964.3685975355,-750.023348899675,T92+G,2.847266408430187,GTR+G,all_unique_105_ModelSelection_AllSites.xlsx
+all_unique,PartialDeletion80,K2+G,2697.27447509353,1583.38093764451,-557.364444586824,K2,0.27929344506992493,K2+G,all_unique_105_ModelSelection_PartialDeletion80.xlsx

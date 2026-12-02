@@ -1,0 +1,22 @@
+{
+  "A": {
+    "records": 53,
+    "columns": 35,
+    "cells": 1855,
+    "seed_residues": 371,
+    "segments": 116,
+    "gaps_marked": 0
+  },
+  "B": {
+    "records": 59,
+    "columns": 41,
+    "cells": 2419,
+    "seed_residues": 413,
+    "segments": 59,
+    "gaps_marked": 0
+  },
+  "layout": "side-by-side, equal scale; source tracks retained below each alignment",
+  "width_mm": 180,
+  "height_mm": 206.5909090909091,
+  "PNG_dpi": 600
+}

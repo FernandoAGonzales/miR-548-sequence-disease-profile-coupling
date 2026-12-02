@@ -1,0 +1,9 @@
+Version,Tier,Resolution,Source components,Occupied tips,Columns,Positive cells,Pairs with no overlap,Total pairs
+v23,Qualified,broad,35,20,4,23,74,190
+v23,Qualified,granular,35,20,25,35,175,190
+v23,Expanded,broad,56,30,4,41,151,435
+v23,Expanded,granular,56,30,37,56,400,435
+v24,Qualified,broad,27,18,4,21,55,153
+v24,Qualified,granular,27,18,21,27,143,153
+v24,Expanded,broad,56,29,4,39,146,406
+v24,Expanded,granular,56,29,36,56,368,406

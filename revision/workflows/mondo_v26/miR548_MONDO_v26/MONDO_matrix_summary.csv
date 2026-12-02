@@ -1,0 +1,5 @@
+Tier,Resolution,Source records,Occupied sequence tips,MONDO IDs,Positive binary cells,Pairs,Pairs with no shared ID,Excluded previously occupied tips
+Qualified,exact,24,17,18,24,136,126,release23.1_all_SEQ011
+Qualified,anchor,27,18,21,27,153,143,
+Expanded,exact,42,20,25,42,190,158,release23.1_all_SEQ002 | release23.1_all_SEQ011 | release23.1_all_SEQ017 | release23.1_all_SEQ018 | release23.1_all_SEQ032 | release23.1_all_SEQ039 | release23.1_all_SEQ043 | release23.1_all_SEQ076 | release23.1_all_SEQ081
+Expanded,anchor,56,29,34,56,406,365,

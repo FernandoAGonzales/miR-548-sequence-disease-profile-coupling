@@ -1,0 +1,31 @@
+{
+  "release": "releases/2026-10-06",
+  "bytes": 53320617,
+  "SHA256": "2631e8e165d41def1a46749adb1ce0a336c8aba7f6bc0978729592cee8fed60b",
+  "active_MONDO_terms": 32134,
+  "active_MONDO_is_a_edges": 46732,
+  "is_a_DAG": true,
+  "all_selected_anchors_root_reachable": true,
+  "mapping_counts": {
+    "exact": 25,
+    "broader": 11
+  },
+  "qualified_phenotypes_mapping_counts": {
+    "exact": 18,
+    "broader": 3
+  },
+  "edge_counts": {
+    "Qualified": {
+      "broader": 3,
+      "exact": 24
+    },
+    "Expanded": {
+      "broader": 14,
+      "exact": 42
+    }
+  },
+  "unique_anchor_ids": 34,
+  "clinical_tiers_unchanged": true,
+  "matrix_reconstruction_pass": true,
+  "semantic_similarity_not_computed": true
+}

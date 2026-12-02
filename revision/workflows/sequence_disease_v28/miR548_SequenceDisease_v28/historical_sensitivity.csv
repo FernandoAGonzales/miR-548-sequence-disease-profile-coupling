@@ -1,0 +1,9 @@
+Tier,Resolution,Reference,Tips,Pairs,Rho,P,Excluded,BH_q_8
+Qualified,Broad,Historical,18,153,-0.21575040281384694,0.1296,,0.3064
+Qualified,Broad,Current matched,18,153,-0.20769990648003916,0.1532,,0.3064
+Qualified,Phenotype,Historical,18,153,0.05633034031287074,0.6128,,0.618
+Qualified,Phenotype,Current matched,18,153,0.05612337482072975,0.618,,0.618
+Expanded,Broad,Historical,29,406,-0.1536658384547938,0.0567,,0.2268
+Expanded,Broad,Current matched,29,406,-0.18295043709253897,0.038,,0.2268
+Expanded,Phenotype,Historical,29,406,-0.059176569944573675,0.3817,,0.5089333333333333
+Expanded,Phenotype,Current matched,29,406,-0.08475727290140586,0.2316,,0.37056

@@ -1,0 +1,106 @@
+Plot row,Tree ID,Display label,Arm group,Annotated arm,All names,All MIMATs,Qualified evidence labels,Expanded evidence labels,Qualified Cancer,Qualified Infectious,Qualified Inflammatory,Qualified Autoimmune,Expanded Cancer,Expanded Infectious,Expanded Inflammatory,Expanded Autoimmune
+1,release23.1_all_SEQ050,miR-548v-3p,3p-enriched,3p,hsa-miR-548v-3p,MIMAT0015020,hsa-miR-548v-3p,hsa-miR-548v-3p,1,0,0,0,1,0,0,0
+2,release23.1_all_SEQ086,miR-548b-3p,3p-enriched,3p,hsa-miR-548b-3p,MIMAT0003254,hsa-miR-548b-3p,hsa-miR-548b-3p,1,0,0,0,1,0,0,0
+3,release23.1_all_SEQ058,miR-548bb-3p,3p-enriched,3p,hsa-miR-548bb-3p,MIMAT0035704,,,0,0,0,0,0,0,0,0
+4,release23.1_all_SEQ057,miR-548d-3p,3p-enriched,3p,hsa-miR-548d-3p,MIMAT0003323,,,0,0,0,0,0,0,0,0
+5,release23.1_all_SEQ074,miR-548at-3p,3p-enriched,3p,hsa-miR-548at-3p,MIMAT0022278,,,0,0,0,0,0,0,0,0
+6,release23.1_all_SEQ052,miR-548s-3p,3p-enriched,3p,hsa-miR-548s-3p,MIMAT0014987,,,0,0,0,0,0,0,0,0
+7,release23.1_all_SEQ101,miR-548ar-3p,3p-enriched,3p,hsa-miR-548ar-3p,MIMAT0022266,,,0,0,0,0,0,0,0,0
+8,release23.1_all_SEQ009,miR-548av-3p,3p-enriched,3p,hsa-miR-548av-3p,MIMAT0022304,,,0,0,0,0,0,0,0,0
+9,release23.1_all_SEQ088,miR-548o-3p,3p-enriched,3p,hsa-miR-548o-3p,MIMAT0005919,hsa-miR-548o-3p,hsa-miR-548o-3p,0,0,1,0,1,0,1,0
+10,release23.1_all_SEQ053,miR-548ag-1-3p,3p-enriched,3p,hsa-miR-548ag-1-3p,MIMAT0050617,,,0,0,0,0,0,0,0,0
+11,release23.1_all_SEQ010,miR-548g-3p,3p-enriched,3p,hsa-miR-548g-3p,MIMAT0005912,,,0,0,0,0,0,0,0,0
+12,release23.1_all_SEQ063,miR-548ac-3p,3p-enriched,3p,hsa-miR-548ac-3p,MIMAT0018938,hsa-miR-548ac-3p,hsa-miR-548ac-3p,1,0,0,0,1,0,0,0
+13,release23.1_all_SEQ067,miR-548ae-3p,3p-enriched,3p,hsa-miR-548ae-3p,MIMAT0018954,,,0,0,0,0,0,0,0,0
+14,release23.1_all_SEQ099,miR-548x-2-3p,3p-enriched,3p,hsa-miR-548x-2-3p,MIMAT0015081,,,0,0,0,0,0,0,0,0
+15,release23.1_all_SEQ076,miR-548a-3p,3p-enriched,3p,hsa-miR-548a-3p,MIMAT0003251,,hsa-miR-548a-3p,0,0,0,0,0,0,1,0
+16,release23.1_all_SEQ105,miR-548h-1-3p,3p-enriched,3p,hsa-miR-548h-1-3p,MIMAT0050542,,,0,0,0,0,0,0,0,0
+17,release23.1_all_SEQ008,miR-548ak-3p,3p-enriched,3p,hsa-miR-548ak-3p,MIMAT0050630,,,0,0,0,0,0,0,0,0
+18,release23.1_all_SEQ087,miR-548c-3p,3p-enriched,3p,hsa-miR-548c-3p,MIMAT0003285,,hsa-miR-548c-3p,0,0,0,0,1,0,0,0
+19,release23.1_all_SEQ075,miR-548ay-3p,3p-enriched,3p,hsa-miR-548ay-3p,MIMAT0025453,,,0,0,0,0,0,0,0,0
+20,release23.1_all_SEQ090,miR-548aw-3p,3p-enriched,3p,hsa-miR-548aw-3p,MIMAT0050649,,,0,0,0,0,0,0,0,0
+21,release23.1_all_SEQ100,miR-548as-3p,3p-enriched,3p,hsa-miR-548as-3p,MIMAT0022268,,,0,0,0,0,0,0,0,0
+22,release23.1_all_SEQ007,miR-548n-3p,3p-enriched,3p,hsa-miR-548n-3p,MIMAT0050538,,,0,0,0,0,0,0,0,0
+23,release23.1_all_SEQ003,miR-548e-3p,3p-enriched,3p,hsa-miR-548e-3p,MIMAT0005874,hsa-miR-548e-3p,hsa-miR-548e-3p,1,0,0,0,1,1,1,0
+24,release23.1_all_SEQ041,miR-548ao-3p,3p-enriched,3p,hsa-miR-548ao-3p,MIMAT0021030,hsa-miR-548ao-3p,hsa-miR-548ao-3p,1,0,0,0,1,0,0,0
+25,release23.1_all_SEQ006,miR-548bc-3p,3p-enriched,3p,hsa-miR-548bc-3p,MIMAT0039765,,,0,0,0,0,0,0,0,0
+26,release23.1_all_SEQ065,miR-548y-3p,3p-enriched,3p,hsa-miR-548y-3p,MIMAT0050602,,,0,0,0,0,0,0,0,0
+27,release23.1_all_SEQ064,miR-548ax-3p,3p-enriched,3p,hsa-miR-548ax-3p,MIMAT0060808,,,0,0,0,0,0,0,0,0
+28,release23.1_all_SEQ073,miR-548f-3p,3p-enriched,3p,hsa-miR-548f-3p,MIMAT0005895,,,0,0,0,0,0,0,0,0
+29,release23.1_all_SEQ001,miR-548ap-3p,3p-enriched,3p,hsa-miR-548ap-3p,MIMAT0021038,,,0,0,0,0,0,0,0,0
+30,release23.1_all_SEQ002,miR-548aa-3p / t-3p,3p-enriched,3p,hsa-miR-548aa-3p; hsa-miR-548t-3p,MIMAT0018447; MIMAT0022730,,hsa-miR-548aa-3p,0,0,0,0,0,0,1,0
+31,release23.1_all_SEQ046,miR-548h-2-3p,3p-enriched,3p,hsa-miR-548h-2-3p,MIMAT0050541,,,0,0,0,0,0,0,0,0
+32,release23.1_all_SEQ089,miR-548w-3p,3p-enriched,3p,hsa-miR-548w-3p,MIMAT0050576,,,0,0,0,0,0,0,0,0
+33,release23.1_all_SEQ085,miR-548ag-2-3p,3p-enriched,3p,hsa-miR-548ag-2-3p,MIMAT0050616,,,0,0,0,0,0,0,0,0
+34,release23.1_all_SEQ054,miR-548f-2-5p *,3p-enriched,5p,hsa-miR-548f-2-5p,MIMAT0061369,,,0,0,0,0,0,0,0,0
+35,release23.1_all_SEQ072,miR-548j-3p,3p-enriched,3p,hsa-miR-548j-3p,MIMAT0026737,,,0,0,0,0,0,0,0,0
+36,release23.1_all_SEQ059,miR-548z-3p,3p-enriched,3p,hsa-miR-548z-3p,MIMAT0018446,,,0,0,0,0,0,0,0,0
+37,release23.1_all_SEQ061,miR-548k-3p,3p-enriched,3p,hsa-miR-548k-3p,MIMAT0050525,,,0,0,0,0,0,0,0,0
+38,release23.1_all_SEQ060,miR-548h-3p,3p-enriched,3p,hsa-miR-548h-3p,MIMAT0022723,,,0,0,0,0,0,0,0,0
+39,release23.1_all_SEQ062,miR-548an-3p,3p-enriched,3p,hsa-miR-548an-3p,MIMAT0050637,,,0,0,0,0,0,0,0,0
+40,release23.1_all_SEQ045,miR-548al-3p,3p-enriched,3p,hsa-miR-548al-3p,MIMAT0019024,,,0,0,0,0,0,0,0,0
+41,release23.1_all_SEQ091,miR-548ad-3p,3p-enriched,3p,hsa-miR-548ad-3p,MIMAT0018946,,,0,0,0,0,0,0,0,0
+42,release23.1_all_SEQ004,miR-548az-3p,3p-enriched,3p,hsa-miR-548az-3p,MIMAT0025457,,,0,0,0,0,0,0,0,0
+43,release23.1_all_SEQ066,miR-548ba-3p,3p-enriched,3p,hsa-miR-548ba-3p,MIMAT0050665,,,0,0,0,0,0,0,0,0
+44,release23.1_all_SEQ005,miR-548aj-3p,3p-enriched,3p,hsa-miR-548aj-3p,MIMAT0018990,,,0,0,0,0,0,0,0,0
+45,release23.1_all_SEQ083,miR-548u-3p,3p-enriched,3p,hsa-miR-548u-3p,MIMAT0015013,,,0,0,0,0,0,0,0,0
+46,release23.1_all_SEQ068,miR-548aq-3p / h-3-3p,3p-enriched,3p,hsa-miR-548aq-3p; hsa-miR-548h-3-3p,MIMAT0022264; MIMAT0050543,,,0,0,0,0,0,0,0,0
+47,release23.1_all_SEQ071,miR-548am-3p,3p-enriched,3p,hsa-miR-548am-3p,MIMAT0019076,,,0,0,0,0,0,0,0,0
+48,release23.1_all_SEQ103,miR-548p-3p,3p-enriched,3p,hsa-miR-548p-3p,MIMAT0005934,hsa-miR-548p-3p,hsa-miR-548p-3p,1,0,0,0,1,0,0,0
+49,release23.1_all_SEQ094,miR-548au-3p,3p-enriched,3p,hsa-miR-548au-3p,MIMAT0022292,,,0,0,0,0,0,0,0,0
+50,release23.1_all_SEQ069,miR-548l-3p,3p-enriched,3p,hsa-miR-548l-3p,MIMAT0050528,,,0,0,0,0,0,0,0,0
+51,release23.1_all_SEQ070,miR-548ah-3p,3p-enriched,3p,hsa-miR-548ah-3p,MIMAT0020957,,,0,0,0,0,0,0,0,0
+52,release23.1_all_SEQ012,miR-548bb-5p,5p-enriched,5p,hsa-miR-548bb-5p,MIMAT0035703,,,0,0,0,0,0,0,0,0
+53,release23.1_all_SEQ104,miR-548aa-1-5p / aa-2-5p,5p-enriched,5p,hsa-miR-548aa-1-5p; hsa-miR-548aa-2-5p,MIMAT0050605; MIMAT0050606,,,0,0,0,0,0,0,0,0
+54,release23.1_all_SEQ047,miR-548ao-5p,5p-enriched,5p,hsa-miR-548ao-5p,MIMAT0021029,,,0,0,0,0,0,0,0,0
+55,release23.1_all_SEQ013,miR-548ak-5p,5p-enriched,5p,hsa-miR-548ak-5p,MIMAT0019013,,,0,0,0,0,0,0,0,0
+56,release23.1_all_SEQ014,miR-548w-5p,5p-enriched,5p,hsa-miR-548w-5p,MIMAT0015060,,,0,0,0,0,0,0,0,0
+57,release23.1_all_SEQ022,miR-548ap-5p,5p-enriched,5p,hsa-miR-548ap-5p,MIMAT0021037,,,0,0,0,0,0,0,0,0
+58,release23.1_all_SEQ023,miR-548j-5p,5p-enriched,5p,hsa-miR-548j-5p,MIMAT0005875,,,0,0,0,0,0,0,0,0
+59,release23.1_all_SEQ077,miR-548e-5p,5p-enriched,5p,hsa-miR-548e-5p,MIMAT0026736,,,0,0,0,0,0,0,0,0
+60,release23.1_all_SEQ016,miR-548h-5p,5p-enriched,5p,hsa-miR-548h-5p,MIMAT0005928,,,0,0,0,0,0,0,0,0
+61,release23.1_all_SEQ048,miR-548bc-5p,5p-enriched,5p,hsa-miR-548bc-5p,MIMAT0050674,,,0,0,0,0,0,0,0,0
+62,release23.1_all_SEQ015,miR-548y-5p,5p-enriched,5p,hsa-miR-548y-5p,MIMAT0018354,,hsa-miR-548y-5p,0,0,0,0,1,0,0,0
+63,release23.1_all_SEQ078,miR-548f-5-5p,5p-enriched,5p,hsa-miR-548f-5-5p,MIMAT0050532,,,0,0,0,0,0,0,0,0
+64,release23.1_all_SEQ055,miR-548u-5p,5p-enriched,5p,hsa-miR-548u-5p,MIMAT0061371,,,0,0,0,0,0,0,0,0
+65,release23.1_all_SEQ097,miR-548aw-5p,5p-enriched,5p,hsa-miR-548aw-5p,MIMAT0022471,,,0,0,0,0,0,0,0,0
+66,release23.1_all_SEQ056,miR-548f-4-5p,5p-enriched,5p,hsa-miR-548f-4-5p,MIMAT0050531,,,0,0,0,0,0,0,0,0
+67,release23.1_all_SEQ096,miR-548f-5p,5p-enriched,5p,hsa-miR-548f-5p,MIMAT0026739,,,0,0,0,0,0,0,0,0
+68,release23.1_all_SEQ024,miR-548v-5p,5p-enriched,5p,hsa-miR-548v-5p,MIMAT0050563,,,0,0,0,0,0,0,0,0
+69,release23.1_all_SEQ049,miR-548ax-5p,5p-enriched,5p,hsa-miR-548ax-5p,MIMAT0022474,,,0,0,0,0,0,0,0,0
+70,release23.1_all_SEQ098,miR-548z-5p,5p-enriched,5p,hsa-miR-548z-5p,MIMAT0050604,,,0,0,0,0,0,0,0,0
+71,release23.1_all_SEQ025,miR-548au-5p,5p-enriched,5p,hsa-miR-548au-5p,MIMAT0022291,,,0,0,0,0,0,0,0,0
+72,release23.1_all_SEQ026,miR-548c-5p / o-5p / am-5p,5p-enriched,5p,hsa-miR-548c-5p; hsa-miR-548o-5p; hsa-miR-548am-5p,MIMAT0004806; MIMAT0022738; MIMAT0022740,hsa-miR-548c-5p,hsa-miR-548c-5p,1,0,0,0,1,1,1,0
+73,release23.1_all_SEQ021,miR-548as-5p,5p-enriched,5p,hsa-miR-548as-5p,MIMAT0022267,,,0,0,0,0,0,0,0,0
+74,release23.1_all_SEQ037,miR-548l-5p,5p-enriched,5p,hsa-miR-548l-5p,MIMAT0005889,hsa-miR-548l-5p,hsa-miR-548l-5p,1,0,0,0,1,0,0,0
+75,release23.1_all_SEQ019,miR-548a-5p,5p-enriched,5p,hsa-miR-548a-5p,MIMAT0004803,,hsa-miR-548a-5p,0,0,0,0,1,0,0,0
+76,release23.1_all_SEQ020,miR-548i-5p,5p-enriched,5p,hsa-miR-548i-5p,MIMAT0005935,hsa-miR-548i-5p,hsa-miR-548i-5p,0,1,0,0,0,1,0,0
+77,release23.1_all_SEQ035,miR-548av-5p,5p-enriched,5p,hsa-miR-548av-5p,MIMAT0022303,,,0,0,0,0,0,0,0,0
+78,release23.1_all_SEQ036,miR-548k-5p,5p-enriched,5p,hsa-miR-548k-5p,MIMAT0005882,hsa-miR-548k-5p,hsa-miR-548k-5p,1,0,0,1,1,0,0,1
+79,release23.1_all_SEQ095,miR-548q-5p,5p-enriched,5p,hsa-miR-548q-5p,MIMAT0011163,hsa-miR-548q-5p,hsa-miR-548q-5p,1,0,0,0,1,0,0,0
+80,release23.1_all_SEQ102,miR-548q-3p *,5p-enriched,3p,hsa-miR-548q-3p,MIMAT0061370,,,0,0,0,0,0,0,0,0
+81,release23.1_all_SEQ092,miR-548aq-5p,5p-enriched,5p,hsa-miR-548aq-5p,MIMAT0022263,,,0,0,0,0,0,0,0,0
+82,release23.1_all_SEQ093,miR-548al-5p,5p-enriched,5p,hsa-miR-548al-5p,MIMAT0050631,,,0,0,0,0,0,0,0,0
+83,release23.1_all_SEQ079,miR-548g-5p,5p-enriched,5p,hsa-miR-548g-5p,MIMAT0022722,,,0,0,0,0,0,0,0,0
+84,release23.1_all_SEQ017,miR-548x-5p / aj-5p,5p-enriched,5p,hsa-miR-548x-5p; hsa-miR-548aj-5p,MIMAT0022733; MIMAT0022739,,hsa-miR-548x-5p,0,0,0,0,0,0,1,0
+85,release23.1_all_SEQ018,miR-548ar-5p,5p-enriched,5p,hsa-miR-548ar-5p,MIMAT0022265,,hsa-miR-548ar-5p,0,0,0,0,1,0,0,0
+86,release23.1_all_SEQ043,miR-548ai-5p,5p-enriched,5p,hsa-miR-548ai-5p,MIMAT0018989,,hsa-miR-548ai-5p,0,0,0,0,0,0,1,0
+87,release23.1_all_SEQ038,miR-548ah-5p,5p-enriched,5p,hsa-miR-548ah-5p,MIMAT0018972,hsa-miR-548ah-5p,hsa-miR-548ah-5p,0,1,0,0,0,1,0,0
+88,release23.1_all_SEQ051,miR-548s-5p,5p-enriched,5p,hsa-miR-548s-5p,MIMAT0050553,,,0,0,0,0,0,0,0,0
+89,release23.1_all_SEQ027,miR-548a-2-5p,5p-enriched,5p,hsa-miR-548a-2-5p,MIMAT0050504,,,0,0,0,0,0,0,0,0
+90,release23.1_all_SEQ032,miR-548ad-5p / ae-5p,5p-enriched,5p,hsa-miR-548ad-5p; hsa-miR-548ae-5p,MIMAT0032114; MIMAT0032115,,hsa-miR-548ad-5p; hsa-miR-548ae-5p,0,0,0,0,0,0,1,0
+91,release23.1_all_SEQ034,miR-548d-5p,5p-enriched,5p,hsa-miR-548d-5p,MIMAT0004812,hsa-miR-548d-5p,hsa-miR-548d-5p,1,0,1,0,1,1,1,0
+92,release23.1_all_SEQ028,miR-548a-1-5p,5p-enriched,5p,hsa-miR-548a-1-5p,MIMAT0050503,,,0,0,0,0,0,0,0,0
+93,release23.1_all_SEQ033,miR-548ay-5p,5p-enriched,5p,hsa-miR-548ay-5p,MIMAT0025452,,,0,0,0,0,0,0,0,0
+94,release23.1_all_SEQ031,miR-548b-5p,5p-enriched,5p,hsa-miR-548b-5p,MIMAT0004798,hsa-miR-548b-5p,hsa-miR-548b-5p,1,1,0,0,1,1,0,0
+95,release23.1_all_SEQ030,miR-548x-2-5p,5p-enriched,5p,hsa-miR-548x-2-5p,MIMAT0050628,,,0,0,0,0,0,0,0,0
+96,release23.1_all_SEQ029,miR-548ab-5p,5p-enriched,5p,hsa-miR-548ab-5p,MIMAT0018928,,,0,0,0,0,0,0,0,0
+97,release23.1_all_SEQ080,miR-548n-5p,5p-enriched,5p,hsa-miR-548n-5p,MIMAT0005916,,,0,0,0,0,0,0,0,0
+98,release23.1_all_SEQ081,miR-548t-5p,5p-enriched,5p,hsa-miR-548t-5p,MIMAT0015009,,hsa-miR-548t-5p,0,0,0,0,1,0,0,0
+99,release23.1_all_SEQ082,miR-548az-5p,5p-enriched,5p,hsa-miR-548az-5p,MIMAT0025456,,,0,0,0,0,0,0,0,0
+100,release23.1_all_SEQ040,miR-548ac-5p,5p-enriched,5p,hsa-miR-548ac-5p,MIMAT0050609,,,0,0,0,0,0,0,0,0
+101,release23.1_all_SEQ011,miR-548an-5p,5p-enriched,5p,hsa-miR-548an-5p,MIMAT0019079,hsa-miR-548an-5p,hsa-miR-548an-5p,1,0,0,0,1,0,0,0
+102,release23.1_all_SEQ039,miR-548at-5p,5p-enriched,5p,hsa-miR-548at-5p,MIMAT0022277,,hsa-miR-548at-5p,0,0,0,0,0,0,1,0
+103,release23.1_all_SEQ044,miR-548ag-5p,5p-enriched,5p,hsa-miR-548ag-5p,MIMAT0018969,hsa-miR-548ag-5p,hsa-miR-548ag-5p,1,0,0,0,1,0,0,0
+104,release23.1_all_SEQ084,miR-548m-5p,5p-enriched,5p,hsa-miR-548m-5p,MIMAT0005917,hsa-miR-548m-5p,hsa-miR-548m-5p,0,1,0,0,1,1,0,0
+105,release23.1_all_SEQ042,miR-548ba-5p,5p-enriched,5p,hsa-miR-548ba-5p,MIMAT0031175,,,0,0,0,0,0,0,0,0

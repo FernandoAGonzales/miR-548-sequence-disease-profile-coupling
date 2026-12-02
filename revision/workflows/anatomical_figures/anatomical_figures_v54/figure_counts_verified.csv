@@ -1,0 +1,37 @@
+Figure,Anatomical grouping,Disease category,Clinical phenotype,Qualified,Additional conditional-only,Expanded total
+2,Respiratory / sinonasal,Infectious,Chronic Pseudomonas aeruginosa infection in cystic fibrosis,0,1,1
+2,Respiratory / sinonasal,Inflammatory,Chronic rhinosinusitis with nasal polyps,0,1,1
+2,Respiratory / sinonasal,Inflammatory,Pediatric bronchial asthma,0,1,1
+2,Hepatobiliary / pancreatic,Infectious,Chronic hepatitis B infection,1,0,1
+2,Hepatobiliary / pancreatic,Infectious,Hepatitis C virus infection,1,0,1
+2,Hepatobiliary / pancreatic,Inflammatory,Acute pancreatitis,1,0,1
+2,Hepatobiliary / pancreatic,Inflammatory,Moderate/severe acute pancreatitis,0,1,1
+2,Renal,Inflammatory,Mesangial proliferative glomerulonephritis,1,0,1
+2,Central nervous system,Infectious,Subacute sclerosing panencephalitis,2,1,3
+2,Hematopoietic / circulating cells,Infectious,HTLV-2 infection (pooled PBMC),0,1,1
+2,Neuromuscular / immune,Autoimmune,Myasthenia gravis with thymic hyperplasia,1,0,1
+2,Pregnancy / obstetric,Inflammatory,Preeclampsia,0,1,1
+2,Pregnancy / obstetric,Inflammatory,Preterm birth with acute chorioamnionitis,0,4,4
+3,Endocrine / thyroid,Cancer,Papillary thyroid carcinoma,1,1,2
+3,Endocrine / thyroid,Cancer,Follicular-variant papillary thyroid carcinoma,0,1,1
+3,Hematopoietic / lymphatic,Cancer,Multiple myeloma,1,1,2
+3,Digestive / hepatopancreatic,Cancer,Esophageal adenocarcinoma,1,0,1
+3,Digestive / hepatopancreatic,Cancer,Esophageal squamous cell carcinoma,1,0,1
+3,Digestive / hepatopancreatic,Cancer,Gastric cancer,0,1,1
+3,Digestive / hepatopancreatic,Cancer,Hepatocellular carcinoma,3,2,5
+3,Digestive / hepatopancreatic,Cancer,Pancreatic carcinoma,1,0,1
+3,Digestive / hepatopancreatic,Cancer,Colorectal cancer,1,0,1
+3,Skeletal (site unspecified),Cancer,Osteosarcoma,0,1,1
+3,Central nervous system,Cancer,Astrocytoma WHO II–IV,1,0,1
+3,Head and neck,Cancer,Hypopharyngeal squamous cell carcinoma,1,0,1
+3,Head and neck,Cancer,Laryngeal squamous cell carcinoma,1,0,1
+3,Head and neck,Cancer,Nasopharyngeal carcinoma,1,0,1
+3,Respiratory,Cancer,Lung adenocarcinoma,1,2,3
+3,Respiratory,Cancer,Lung squamous cell carcinoma,0,1,1
+3,Respiratory,Cancer,Non-small cell lung cancer (histology hold),0,1,1
+3,Breast,Cancer,Breast cancer,4,2,6
+3,Breast,Cancer,Stage I breast carcinoma,0,1,1
+3,Breast,Cancer,Triple-negative breast cancer,0,1,1
+3,Gynecologic,Cancer,Ovarian carcinoma,1,1,2
+3,Gynecologic,Cancer,Endometrial carcinoma,1,1,2
+3,Gynecologic,Cancer,Grade 2 endometrioid endometrial carcinoma,0,1,1

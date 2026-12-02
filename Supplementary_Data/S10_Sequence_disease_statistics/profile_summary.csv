@@ -1,0 +1,9 @@
+Tier,Resolution,Tips,Arm3p,Arm5p,Columns,Positive_cells,Distinct_profiles,Pairs,No_overlap,Identical_profiles,Mean_Jaccard
+Qualified,Broad,18,7,11,4,21,6,153,55,58,0.4934640522875817
+Qualified,Phenotype,18,7,11,21,27,18,153,143,0,0.9790849673202615
+Qualified,MONDO exact,17,7,10,18,24,17,136,126,0,0.971813725490196
+Qualified,MONDO anchor,18,7,11,21,27,18,153,143,0,0.9790849673202615
+Expanded,Broad,29,10,19,4,39,7,406,146,111,0.5704022988505747
+Expanded,Phenotype,29,10,19,36,56,25,406,368,7,0.964188951442646
+Expanded,MONDO exact,20,8,12,25,42,19,190,158,1,0.9488868003341688
+Expanded,MONDO anchor,29,10,19,34,56,25,406,365,7,0.9624003049495661

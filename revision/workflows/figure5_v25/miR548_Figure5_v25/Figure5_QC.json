@@ -1,0 +1,45 @@
+{
+  "tips": 105,
+  "accessions": 112,
+  "all_pairwise_distances_checked": 5460,
+  "max_absolute_patristic_distance_error": 6.661338147750939e-16,
+  "supported_original_edges": 4,
+  "support_percentages": [
+    64.35,
+    67.25,
+    71.39999999999999,
+    86.5
+  ],
+  "arm_group_sizes": [
+    51,
+    54
+  ],
+  "arm_agreement": 103,
+  "qualified_positive_cells": 21,
+  "expanded_positive_cells": 39,
+  "conditional_only_cells": 18,
+  "qualified_nonempty_tips": 18,
+  "expanded_nonempty_tips": 29,
+  "dimensions_mm": [
+    180,
+    310
+  ],
+  "display_root": "midpoint of supported arm-associated edge, no evolutionary direction implied",
+  "qualified_granular": [
+    18,
+    21,
+    27
+  ],
+  "expanded_granular": [
+    29,
+    36,
+    56
+  ],
+  "granular_value_codes": {
+    "0": "no eligible evidence",
+    "1": "qualified",
+    "2": "conditional-only"
+  },
+  "all_four_matrices_reconstructed_from_edges": true,
+  "clinical_snapshot": "v24, unresolved source reviews retained, no promotions"
+}

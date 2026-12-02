@@ -1,0 +1,33 @@
+{
+  "3p": {
+    "unique_sequences": 51,
+    "accession_records": 53,
+    "alignment_columns": 35,
+    "alignment_cells": 1785,
+    "seed_residues": 357,
+    "bracket_segments": 111,
+    "gaps_marked": 0,
+    "duplicate_groups": 2,
+    "reference_accessions_verified": 53,
+    "nongap": 1086,
+    "columns_at_least_80pct": 20
+  },
+  "5p": {
+    "unique_sequences": 54,
+    "accession_records": 59,
+    "alignment_columns": 41,
+    "alignment_cells": 2214,
+    "seed_residues": 378,
+    "bracket_segments": 54,
+    "gaps_marked": 0,
+    "duplicate_groups": 4,
+    "reference_accessions_verified": 59,
+    "nongap": 1131,
+    "columns_at_least_80pct": 19
+  },
+  "layout": {
+    "width_mm": 180,
+    "height_mm": 160.8628659476117,
+    "style": "discontinuous lower brackets; frequency logo and fractional occupancy calculated directly; independently aligned unique datasets"
+  }
+}

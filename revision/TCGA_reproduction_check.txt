@@ -1,0 +1,12 @@
+        Population Strategy  N  Normal_median_RPM  Tumor_median_RPM  Median_paired_difference  Median_difference_CI_low  Median_difference_CI_high  Group_median_ratio     W  P_exact  Rank_biserial  Tumor_lower  Tumor_higher
+     All PTC pairs        A 59           3.444275          1.811474                 -1.400282                 -2.158166                  -1.011458            0.525938 322.0 0.000009      -0.636158           45            14
+     All PTC pairs        B 59           1.424317          0.870483                 -0.488634                 -0.805795                  -0.307727            0.611158 508.0 0.003960      -0.425989           40            19
+     All PTC pairs        C 59           3.444275          1.811474                 -1.400282                 -2.158166                  -1.011458            0.525938 322.0 0.000009      -0.636158           45            14
+     All PTC pairs        D 59           3.382877          1.775460                 -1.400282                 -2.031215                  -0.937983            0.524837 328.0 0.000011      -0.629379           46            13
+Restrictive subset        A 54           3.413576          1.861754                 -1.355895                 -2.229811                  -0.992713            0.545397 254.0 0.000010      -0.657912           42            12
+Restrictive subset        B 54           1.331446          0.812019                 -0.482743                 -0.820772                  -0.237480            0.609878 427.0 0.006005      -0.424916           37            17
+Restrictive subset        C 54           3.413576          1.861754                 -1.355895                 -2.229811                  -0.992713            0.545397 254.0 0.000010      -0.657912           42            12
+Restrictive subset        D 54           3.356172          1.793467                 -1.355895                 -2.166335                  -0.924436            0.534379 264.0 0.000016      -0.644444           42            12
+SciPy 1.17.0
+
+PASS: all 8 archived statistics rows reproduced within numerical tolerance

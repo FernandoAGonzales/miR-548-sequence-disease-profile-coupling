@@ -1,0 +1,75 @@
+{
+  "status": "LOCAL_CANDIDATE_NOT_PUBLISHED",
+  "verified_evidence_counts": {
+    "S1_Clinical_atlas": 56,
+    "S1_Within_disease": 17,
+    "S2_Source_adjudications": 178,
+    "S3_Interaction_registry": 111,
+    "Table1_reporter_candidates": 31,
+    "Table1_historical_guide": 7,
+    "Supplementary_bibliography": 165,
+    "Excluded_references": 6
+  },
+  "clinical_tier_counts": {
+    "Conditional clinical association (expanded only)": 29,
+    "Qualified clinical association": 27
+  },
+  "reference_numbering": "1–165 consecutive",
+  "SIX1_Table1": "present once",
+  "ROBO1_Table1": "absent",
+  "python_syntax_checks_passed": 11,
+  "tcga_records_manifest_md5_sample_sheet_cohort": 573,
+  "recorded_md5_match": true,
+  "raw_tcga_files_rehashed": false,
+  "paired_statistics": "prior staging check: 8/8 reproduced from processed inputs",
+  "full_pipeline_retested": false,
+  "excluded_from_candidate": [
+    "Figures 1–3, historical rendered graphics, artwork and editable graphic projects",
+    "full third-party MONDO and miRBase inputs",
+    "original GDC manifest and sample sheet",
+    "articles and publisher supplementary files",
+    "manuscript and reviewer response documents",
+    "local_review_only directory"
+  ],
+  "remaining_checks": [
+    "End-to-end workflow verification and missing input handling",
+    "Editor authorization for refs 64 and 132",
+    "Final release metadata and version-specific DOI"
+  ],
+  "public_repository_modified": false,
+  "zenodo_modified": false,
+  "figure_hashes_matched_in_prior_candidate": [
+    "4",
+    "5A",
+    "5B",
+    "6",
+    "7",
+    "8"
+  ],
+  "removed_files_count": 46,
+  "scope": "Data, code and six final manuscript analytical panels; no Figures 1–3 or direct third-party source downloads",
+  "figure_hashes_verified_against_v58_manuscript": [
+    "4",
+    "5A",
+    "5B",
+    "6",
+    "7",
+    "8"
+  ],
+  "supplementary_publication_views": {
+    "files": 121,
+    "unchanged_analytical_files": 108,
+    "clinical_associations": 56,
+    "qualified_clinical_associations": 27,
+    "within_disease_records": 17,
+    "source_assessments": 178,
+    "molecular_interactions": 111,
+    "reference_linkage_component_139": [
+      "50",
+      "51",
+      "90"
+    ],
+    "source_registers_and_workflow_files_preserved": true,
+    "scientific_recalculation": false
+  }
+}

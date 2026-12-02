@@ -1,0 +1,237 @@
+Phenotype,Child ID,Child label,Parent ID,Parent label
+Acute pancreatitis,MONDO:0006515,acute pancreatitis,MONDO:0020683,acute disease
+Acute pancreatitis,MONDO:0020683,acute disease,MONDO:0700096,human disease
+Acute pancreatitis,MONDO:0700096,human disease,MONDO:0000001,disease
+Astrocytoma WHO II–IV,MONDO:0021636,astrocytic tumor,MONDO:0021042,glioma
+Astrocytoma WHO II–IV,MONDO:0021042,glioma,MONDO:0021193,neuroepithelial neoplasm
+Astrocytoma WHO II–IV,MONDO:0021193,neuroepithelial neoplasm,MONDO:0021248,nervous system neoplasm
+Astrocytoma WHO II–IV,MONDO:0021248,nervous system neoplasm,MONDO:0005071,nervous system disorder
+Astrocytoma WHO II–IV,MONDO:0005071,nervous system disorder,MONDO:7770006,disease by body system or component
+Astrocytoma WHO II–IV,MONDO:7770006,disease by body system or component,MONDO:0700096,human disease
+Astrocytoma WHO II–IV,MONDO:0700096,human disease,MONDO:0000001,disease
+Breast cancer,MONDO:0007254,breast cancer,MONDO:0021100,breast neoplasm
+Breast cancer,MONDO:0021100,breast neoplasm,MONDO:0002657,breast disorder
+Breast cancer,MONDO:0002657,breast disorder,MONDO:7770006,disease by body system or component
+Breast cancer,MONDO:7770006,disease by body system or component,MONDO:0700096,human disease
+Breast cancer,MONDO:0700096,human disease,MONDO:0000001,disease
+Chronic Pseudomonas aeruginosa infection in cystic fibrosis,MONDO:0040732,Pseudomonas aeruginosa infectious disease,MONDO:0005141,Pseudomonas infection
+Chronic Pseudomonas aeruginosa infection in cystic fibrosis,MONDO:0005141,Pseudomonas infection,MONDO:0005113,bacterial infectious disease
+Chronic Pseudomonas aeruginosa infection in cystic fibrosis,MONDO:0005113,bacterial infectious disease,MONDO:0005550,infectious disease
+Chronic Pseudomonas aeruginosa infection in cystic fibrosis,MONDO:0005550,infectious disease,MONDO:7770010,disease of primarily extrinsic mechanism
+Chronic Pseudomonas aeruginosa infection in cystic fibrosis,MONDO:7770010,disease of primarily extrinsic mechanism,MONDO:7770008,disease by etiologic mechanism
+Chronic Pseudomonas aeruginosa infection in cystic fibrosis,MONDO:7770008,disease by etiologic mechanism,MONDO:0700096,human disease
+Chronic Pseudomonas aeruginosa infection in cystic fibrosis,MONDO:0700096,human disease,MONDO:0000001,disease
+Chronic hepatitis B infection,MONDO:0005366,chronic hepatitis B virus infection,MONDO:0005344,hepatitis B virus infection
+Chronic hepatitis B infection,MONDO:0005344,hepatitis B virus infection,MONDO:0006011,viral hepatitis
+Chronic hepatitis B infection,MONDO:0006011,viral hepatitis,MONDO:0002251,hepatitis
+Chronic hepatitis B infection,MONDO:0002251,hepatitis,MONDO:0021166,inflammatory disease
+Chronic hepatitis B infection,MONDO:0021166,inflammatory disease,MONDO:7770007,disease by developmental or physiological process
+Chronic hepatitis B infection,MONDO:7770007,disease by developmental or physiological process,MONDO:0700096,human disease
+Chronic hepatitis B infection,MONDO:0700096,human disease,MONDO:0000001,disease
+Chronic rhinosinusitis with nasal polyps,MONDO:0006031,chronic rhinosinusitis,MONDO:0005961,sinusitis
+Chronic rhinosinusitis with nasal polyps,MONDO:0005961,sinusitis,MONDO:0021166,inflammatory disease
+Chronic rhinosinusitis with nasal polyps,MONDO:0021166,inflammatory disease,MONDO:7770007,disease by developmental or physiological process
+Chronic rhinosinusitis with nasal polyps,MONDO:7770007,disease by developmental or physiological process,MONDO:0700096,human disease
+Chronic rhinosinusitis with nasal polyps,MONDO:0700096,human disease,MONDO:0000001,disease
+Colorectal cancer,MONDO:0005575,colorectal cancer,MONDO:0005814,intestinal cancer
+Colorectal cancer,MONDO:0005814,intestinal cancer,MONDO:0002516,digestive system cancer
+Colorectal cancer,MONDO:0002516,digestive system cancer,MONDO:0004335,digestive system disorder
+Colorectal cancer,MONDO:0004335,digestive system disorder,MONDO:7770006,disease by body system or component
+Colorectal cancer,MONDO:7770006,disease by body system or component,MONDO:0700096,human disease
+Colorectal cancer,MONDO:0700096,human disease,MONDO:0000001,disease
+Endometrial carcinoma,MONDO:0002447,endometrial carcinoma,MONDO:0005213,uterine carcinoma
+Endometrial carcinoma,MONDO:0005213,uterine carcinoma,MONDO:0002715,uterine cancer
+Endometrial carcinoma,MONDO:0002715,uterine cancer,MONDO:0001416,female reproductive organ cancer
+Endometrial carcinoma,MONDO:0001416,female reproductive organ cancer,MONDO:0002149,reproductive system cancer
+Endometrial carcinoma,MONDO:0002149,reproductive system cancer,MONDO:0006054,reproductive system neoplasm
+Endometrial carcinoma,MONDO:0006054,reproductive system neoplasm,MONDO:0005039,reproductive system disorder
+Endometrial carcinoma,MONDO:0005039,reproductive system disorder,MONDO:7770006,disease by body system or component
+Endometrial carcinoma,MONDO:7770006,disease by body system or component,MONDO:0700096,human disease
+Endometrial carcinoma,MONDO:0700096,human disease,MONDO:0000001,disease
+Esophageal adenocarcinoma,MONDO:0005028,esophageal adenocarcinoma,MONDO:0019086,carcinoma of esophagus
+Esophageal adenocarcinoma,MONDO:0019086,carcinoma of esophagus,MONDO:0006181,digestive system carcinoma
+Esophageal adenocarcinoma,MONDO:0006181,digestive system carcinoma,MONDO:0002516,digestive system cancer
+Esophageal adenocarcinoma,MONDO:0002516,digestive system cancer,MONDO:0004335,digestive system disorder
+Esophageal adenocarcinoma,MONDO:0004335,digestive system disorder,MONDO:7770006,disease by body system or component
+Esophageal adenocarcinoma,MONDO:7770006,disease by body system or component,MONDO:0700096,human disease
+Esophageal adenocarcinoma,MONDO:0700096,human disease,MONDO:0000001,disease
+Esophageal squamous cell carcinoma,MONDO:0005580,esophageal squamous cell carcinoma,MONDO:0019086,carcinoma of esophagus
+Esophageal squamous cell carcinoma,MONDO:0019086,carcinoma of esophagus,MONDO:0006181,digestive system carcinoma
+Esophageal squamous cell carcinoma,MONDO:0006181,digestive system carcinoma,MONDO:0002516,digestive system cancer
+Esophageal squamous cell carcinoma,MONDO:0002516,digestive system cancer,MONDO:0004335,digestive system disorder
+Esophageal squamous cell carcinoma,MONDO:0004335,digestive system disorder,MONDO:7770006,disease by body system or component
+Esophageal squamous cell carcinoma,MONDO:7770006,disease by body system or component,MONDO:0700096,human disease
+Esophageal squamous cell carcinoma,MONDO:0700096,human disease,MONDO:0000001,disease
+Follicular-variant papillary thyroid carcinoma,MONDO:0005075,thyroid gland papillary carcinoma,MONDO:0015447,differentiated thyroid carcinoma
+Follicular-variant papillary thyroid carcinoma,MONDO:0015447,differentiated thyroid carcinoma,MONDO:0015075,thyroid gland carcinoma
+Follicular-variant papillary thyroid carcinoma,MONDO:0015075,thyroid gland carcinoma,MONDO:0002108,thyroid cancer
+Follicular-variant papillary thyroid carcinoma,MONDO:0002108,thyroid cancer,MONDO:0015074,thyroid tumor
+Follicular-variant papillary thyroid carcinoma,MONDO:0015074,thyroid tumor,MONDO:0002082,endocrine gland neoplasm
+Follicular-variant papillary thyroid carcinoma,MONDO:0002082,endocrine gland neoplasm,MONDO:0005151,endocrine system disorder
+Follicular-variant papillary thyroid carcinoma,MONDO:0005151,endocrine system disorder,MONDO:7770006,disease by body system or component
+Follicular-variant papillary thyroid carcinoma,MONDO:7770006,disease by body system or component,MONDO:0700096,human disease
+Follicular-variant papillary thyroid carcinoma,MONDO:0700096,human disease,MONDO:0000001,disease
+Gastric cancer,MONDO:0001056,gastric cancer,MONDO:0002516,digestive system cancer
+Gastric cancer,MONDO:0002516,digestive system cancer,MONDO:0004335,digestive system disorder
+Gastric cancer,MONDO:0004335,digestive system disorder,MONDO:7770006,disease by body system or component
+Gastric cancer,MONDO:7770006,disease by body system or component,MONDO:0700096,human disease
+Gastric cancer,MONDO:0700096,human disease,MONDO:0000001,disease
+Grade 2 endometrioid endometrial carcinoma,MONDO:0006192,endometrial endometrioid adenocarcinoma,MONDO:0005026,endometrioid adenocarcinoma
+Grade 2 endometrioid endometrial carcinoma,MONDO:0005026,endometrioid adenocarcinoma,MONDO:0001416,female reproductive organ cancer
+Grade 2 endometrioid endometrial carcinoma,MONDO:0001416,female reproductive organ cancer,MONDO:0002149,reproductive system cancer
+Grade 2 endometrioid endometrial carcinoma,MONDO:0002149,reproductive system cancer,MONDO:0006054,reproductive system neoplasm
+Grade 2 endometrioid endometrial carcinoma,MONDO:0006054,reproductive system neoplasm,MONDO:0005039,reproductive system disorder
+Grade 2 endometrioid endometrial carcinoma,MONDO:0005039,reproductive system disorder,MONDO:7770006,disease by body system or component
+Grade 2 endometrioid endometrial carcinoma,MONDO:7770006,disease by body system or component,MONDO:0700096,human disease
+Grade 2 endometrioid endometrial carcinoma,MONDO:0700096,human disease,MONDO:0000001,disease
+HTLV-2 infection (pooled PBMC),MONDO:0021183,HTLV-2 infection,MONDO:0021184,deltaretrovirus infections
+HTLV-2 infection (pooled PBMC),MONDO:0021184,deltaretrovirus infections,MONDO:0100329,primary viral infectious disease
+HTLV-2 infection (pooled PBMC),MONDO:0100329,primary viral infectious disease,MONDO:0005108,viral infectious disease
+HTLV-2 infection (pooled PBMC),MONDO:0005108,viral infectious disease,MONDO:0005550,infectious disease
+HTLV-2 infection (pooled PBMC),MONDO:0005550,infectious disease,MONDO:7770010,disease of primarily extrinsic mechanism
+HTLV-2 infection (pooled PBMC),MONDO:7770010,disease of primarily extrinsic mechanism,MONDO:7770008,disease by etiologic mechanism
+HTLV-2 infection (pooled PBMC),MONDO:7770008,disease by etiologic mechanism,MONDO:0700096,human disease
+HTLV-2 infection (pooled PBMC),MONDO:0700096,human disease,MONDO:0000001,disease
+Hepatitis C virus infection,MONDO:0005231,hepatitis C virus infection,MONDO:0006011,viral hepatitis
+Hepatitis C virus infection,MONDO:0006011,viral hepatitis,MONDO:0002251,hepatitis
+Hepatitis C virus infection,MONDO:0002251,hepatitis,MONDO:0021166,inflammatory disease
+Hepatitis C virus infection,MONDO:0021166,inflammatory disease,MONDO:7770007,disease by developmental or physiological process
+Hepatitis C virus infection,MONDO:7770007,disease by developmental or physiological process,MONDO:0700096,human disease
+Hepatitis C virus infection,MONDO:0700096,human disease,MONDO:0000001,disease
+Hepatocellular carcinoma,MONDO:0007256,hepatocellular carcinoma,MONDO:0018531,carcinoma of liver and intrahepatic biliary tract
+Hepatocellular carcinoma,MONDO:0018531,carcinoma of liver and intrahepatic biliary tract,MONDO:0002691,liver cancer
+Hepatocellular carcinoma,MONDO:0002691,liver cancer,MONDO:0002516,digestive system cancer
+Hepatocellular carcinoma,MONDO:0002516,digestive system cancer,MONDO:0004335,digestive system disorder
+Hepatocellular carcinoma,MONDO:0004335,digestive system disorder,MONDO:7770006,disease by body system or component
+Hepatocellular carcinoma,MONDO:7770006,disease by body system or component,MONDO:0700096,human disease
+Hepatocellular carcinoma,MONDO:0700096,human disease,MONDO:0000001,disease
+Hypopharyngeal squamous cell carcinoma,MONDO:0044638,hypopharynx squamous cell carcinoma,MONDO:0000536,pharyngeal squamous cell carcinoma
+Hypopharyngeal squamous cell carcinoma,MONDO:0000536,pharyngeal squamous cell carcinoma,MONDO:0005517,pharynx cancer
+Hypopharyngeal squamous cell carcinoma,MONDO:0005517,pharynx cancer,MONDO:0000376,respiratory system cancer
+Hypopharyngeal squamous cell carcinoma,MONDO:0000376,respiratory system cancer,MONDO:0005087,respiratory system disorder
+Hypopharyngeal squamous cell carcinoma,MONDO:0005087,respiratory system disorder,MONDO:7770006,disease by body system or component
+Hypopharyngeal squamous cell carcinoma,MONDO:7770006,disease by body system or component,MONDO:0700096,human disease
+Hypopharyngeal squamous cell carcinoma,MONDO:0700096,human disease,MONDO:0000001,disease
+Laryngeal squamous cell carcinoma,MONDO:0005595,laryngeal squamous cell carcinoma,MONDO:0002358,laryngeal carcinoma
+Laryngeal squamous cell carcinoma,MONDO:0002358,laryngeal carcinoma,MONDO:0002352,larynx cancer
+Laryngeal squamous cell carcinoma,MONDO:0002352,larynx cancer,MONDO:0000376,respiratory system cancer
+Laryngeal squamous cell carcinoma,MONDO:0000376,respiratory system cancer,MONDO:0005087,respiratory system disorder
+Laryngeal squamous cell carcinoma,MONDO:0005087,respiratory system disorder,MONDO:7770006,disease by body system or component
+Laryngeal squamous cell carcinoma,MONDO:7770006,disease by body system or component,MONDO:0700096,human disease
+Laryngeal squamous cell carcinoma,MONDO:0700096,human disease,MONDO:0000001,disease
+Lung adenocarcinoma,MONDO:0005061,lung adenocarcinoma,MONDO:0005233,non-small cell lung carcinoma
+Lung adenocarcinoma,MONDO:0005233,non-small cell lung carcinoma,MONDO:0005138,lung carcinoma
+Lung adenocarcinoma,MONDO:0005138,lung carcinoma,MONDO:0008903,lung cancer
+Lung adenocarcinoma,MONDO:0008903,lung cancer,MONDO:0000376,respiratory system cancer
+Lung adenocarcinoma,MONDO:0000376,respiratory system cancer,MONDO:0005087,respiratory system disorder
+Lung adenocarcinoma,MONDO:0005087,respiratory system disorder,MONDO:7770006,disease by body system or component
+Lung adenocarcinoma,MONDO:7770006,disease by body system or component,MONDO:0700096,human disease
+Lung adenocarcinoma,MONDO:0700096,human disease,MONDO:0000001,disease
+Lung squamous cell carcinoma,MONDO:0005097,squamous cell lung carcinoma,MONDO:0005138,lung carcinoma
+Lung squamous cell carcinoma,MONDO:0005138,lung carcinoma,MONDO:0008903,lung cancer
+Lung squamous cell carcinoma,MONDO:0008903,lung cancer,MONDO:0000376,respiratory system cancer
+Lung squamous cell carcinoma,MONDO:0000376,respiratory system cancer,MONDO:0005087,respiratory system disorder
+Lung squamous cell carcinoma,MONDO:0005087,respiratory system disorder,MONDO:7770006,disease by body system or component
+Lung squamous cell carcinoma,MONDO:7770006,disease by body system or component,MONDO:0700096,human disease
+Lung squamous cell carcinoma,MONDO:0700096,human disease,MONDO:0000001,disease
+Mesangial proliferative glomerulonephritis,MONDO:0003139,mesangial proliferative glomerulonephritis,MONDO:0002462,glomerulonephritis
+Mesangial proliferative glomerulonephritis,MONDO:0002462,glomerulonephritis,MONDO:0001166,nephritis
+Mesangial proliferative glomerulonephritis,MONDO:0001166,nephritis,MONDO:0021166,inflammatory disease
+Mesangial proliferative glomerulonephritis,MONDO:0021166,inflammatory disease,MONDO:7770007,disease by developmental or physiological process
+Mesangial proliferative glomerulonephritis,MONDO:7770007,disease by developmental or physiological process,MONDO:0700096,human disease
+Mesangial proliferative glomerulonephritis,MONDO:0700096,human disease,MONDO:0000001,disease
+Moderate/severe acute pancreatitis,MONDO:0006515,acute pancreatitis,MONDO:0020683,acute disease
+Moderate/severe acute pancreatitis,MONDO:0020683,acute disease,MONDO:0700096,human disease
+Moderate/severe acute pancreatitis,MONDO:0700096,human disease,MONDO:0000001,disease
+Multiple myeloma,MONDO:0009693,plasma cell myeloma,MONDO:0000621,immune system cancer
+Multiple myeloma,MONDO:0000621,immune system cancer,MONDO:0005046,immune system disorder
+Multiple myeloma,MONDO:0005046,immune system disorder,MONDO:7770006,disease by body system or component
+Multiple myeloma,MONDO:7770006,disease by body system or component,MONDO:0700096,human disease
+Multiple myeloma,MONDO:0700096,human disease,MONDO:0000001,disease
+Myasthenia gravis with thymic hyperplasia,MONDO:0009688,myasthenia gravis,MONDO:0000590,autoimmune disorder of peripheral nervous system
+Myasthenia gravis with thymic hyperplasia,MONDO:0000590,autoimmune disorder of peripheral nervous system,MONDO:0002977,autoimmune disorder of the nervous system
+Myasthenia gravis with thymic hyperplasia,MONDO:0002977,autoimmune disorder of the nervous system,MONDO:0005071,nervous system disorder
+Myasthenia gravis with thymic hyperplasia,MONDO:0005071,nervous system disorder,MONDO:7770006,disease by body system or component
+Myasthenia gravis with thymic hyperplasia,MONDO:7770006,disease by body system or component,MONDO:0700096,human disease
+Myasthenia gravis with thymic hyperplasia,MONDO:0700096,human disease,MONDO:0000001,disease
+Nasopharyngeal carcinoma,MONDO:0015459,nasopharyngeal carcinoma,MONDO:0021315,malignant tumor of nasopharynx
+Nasopharyngeal carcinoma,MONDO:0021315,malignant tumor of nasopharynx,MONDO:0005375,nasopharyngeal neoplasm
+Nasopharyngeal carcinoma,MONDO:0005375,nasopharyngeal neoplasm,MONDO:0020641,respiratory tract neoplasm
+Nasopharyngeal carcinoma,MONDO:0020641,respiratory tract neoplasm,MONDO:0005087,respiratory system disorder
+Nasopharyngeal carcinoma,MONDO:0005087,respiratory system disorder,MONDO:7770006,disease by body system or component
+Nasopharyngeal carcinoma,MONDO:7770006,disease by body system or component,MONDO:0700096,human disease
+Nasopharyngeal carcinoma,MONDO:0700096,human disease,MONDO:0000001,disease
+Non-small cell lung cancer (histology hold),MONDO:0005233,non-small cell lung carcinoma,MONDO:0005138,lung carcinoma
+Non-small cell lung cancer (histology hold),MONDO:0005138,lung carcinoma,MONDO:0008903,lung cancer
+Non-small cell lung cancer (histology hold),MONDO:0008903,lung cancer,MONDO:0000376,respiratory system cancer
+Non-small cell lung cancer (histology hold),MONDO:0000376,respiratory system cancer,MONDO:0005087,respiratory system disorder
+Non-small cell lung cancer (histology hold),MONDO:0005087,respiratory system disorder,MONDO:7770006,disease by body system or component
+Non-small cell lung cancer (histology hold),MONDO:7770006,disease by body system or component,MONDO:0700096,human disease
+Non-small cell lung cancer (histology hold),MONDO:0700096,human disease,MONDO:0000001,disease
+Osteosarcoma,MONDO:0009807,osteosarcoma,MONDO:0005089,sarcoma
+Osteosarcoma,MONDO:0005089,sarcoma,MONDO:0004992,cancer
+Osteosarcoma,MONDO:0004992,cancer,MONDO:0005070,neoplasm
+Osteosarcoma,MONDO:0005070,neoplasm,MONDO:0023370,neoplastic disease or syndrome
+Osteosarcoma,MONDO:0023370,neoplastic disease or syndrome,MONDO:0045024,cancer or benign tumor
+Osteosarcoma,MONDO:0045024,cancer or benign tumor,MONDO:7770008,disease by etiologic mechanism
+Osteosarcoma,MONDO:7770008,disease by etiologic mechanism,MONDO:0700096,human disease
+Osteosarcoma,MONDO:0700096,human disease,MONDO:0000001,disease
+Ovarian carcinoma,MONDO:0005140,ovarian carcinoma,MONDO:0018364,malignant epithelial tumor of ovary
+Ovarian carcinoma,MONDO:0018364,malignant epithelial tumor of ovary,MONDO:0002229,ovarian epithelial tumor
+Ovarian carcinoma,MONDO:0002229,ovarian epithelial tumor,MONDO:0005626,epithelial neoplasm
+Ovarian carcinoma,MONDO:0005626,epithelial neoplasm,MONDO:0005070,neoplasm
+Ovarian carcinoma,MONDO:0005070,neoplasm,MONDO:0023370,neoplastic disease or syndrome
+Ovarian carcinoma,MONDO:0023370,neoplastic disease or syndrome,MONDO:0045024,cancer or benign tumor
+Ovarian carcinoma,MONDO:0045024,cancer or benign tumor,MONDO:7770008,disease by etiologic mechanism
+Ovarian carcinoma,MONDO:7770008,disease by etiologic mechanism,MONDO:0700096,human disease
+Ovarian carcinoma,MONDO:0700096,human disease,MONDO:0000001,disease
+Pancreatic carcinoma,MONDO:0009831,malignant pancreatic neoplasm,MONDO:0002516,digestive system cancer
+Pancreatic carcinoma,MONDO:0002516,digestive system cancer,MONDO:0004335,digestive system disorder
+Pancreatic carcinoma,MONDO:0004335,digestive system disorder,MONDO:7770006,disease by body system or component
+Pancreatic carcinoma,MONDO:7770006,disease by body system or component,MONDO:0700096,human disease
+Pancreatic carcinoma,MONDO:0700096,human disease,MONDO:0000001,disease
+Papillary thyroid carcinoma,MONDO:0005075,thyroid gland papillary carcinoma,MONDO:0015447,differentiated thyroid carcinoma
+Papillary thyroid carcinoma,MONDO:0015447,differentiated thyroid carcinoma,MONDO:0015075,thyroid gland carcinoma
+Papillary thyroid carcinoma,MONDO:0015075,thyroid gland carcinoma,MONDO:0002108,thyroid cancer
+Papillary thyroid carcinoma,MONDO:0002108,thyroid cancer,MONDO:0015074,thyroid tumor
+Papillary thyroid carcinoma,MONDO:0015074,thyroid tumor,MONDO:0002082,endocrine gland neoplasm
+Papillary thyroid carcinoma,MONDO:0002082,endocrine gland neoplasm,MONDO:0005151,endocrine system disorder
+Papillary thyroid carcinoma,MONDO:0005151,endocrine system disorder,MONDO:7770006,disease by body system or component
+Papillary thyroid carcinoma,MONDO:7770006,disease by body system or component,MONDO:0700096,human disease
+Papillary thyroid carcinoma,MONDO:0700096,human disease,MONDO:0000001,disease
+Pediatric bronchial asthma,MONDO:0004979,asthma,MONDO:0001358,bronchial disorder
+Pediatric bronchial asthma,MONDO:0001358,bronchial disorder,MONDO:0000270,lower respiratory tract disorder
+Pediatric bronchial asthma,MONDO:0000270,lower respiratory tract disorder,MONDO:0005087,respiratory system disorder
+Pediatric bronchial asthma,MONDO:0005087,respiratory system disorder,MONDO:7770006,disease by body system or component
+Pediatric bronchial asthma,MONDO:7770006,disease by body system or component,MONDO:0700096,human disease
+Pediatric bronchial asthma,MONDO:0700096,human disease,MONDO:0000001,disease
+Preeclampsia,MONDO:0005081,preeclampsia,MONDO:0003847,hereditary disease
+Preeclampsia,MONDO:0003847,hereditary disease,MONDO:7770009,disease of genetic or genomic mechanism
+Preeclampsia,MONDO:7770009,disease of genetic or genomic mechanism,MONDO:7770008,disease by etiologic mechanism
+Preeclampsia,MONDO:7770008,disease by etiologic mechanism,MONDO:0700096,human disease
+Preeclampsia,MONDO:0700096,human disease,MONDO:0000001,disease
+Preterm birth with acute chorioamnionitis,MONDO:0000409,chorioamnionitis,MONDO:0021166,inflammatory disease
+Preterm birth with acute chorioamnionitis,MONDO:0021166,inflammatory disease,MONDO:7770007,disease by developmental or physiological process
+Preterm birth with acute chorioamnionitis,MONDO:7770007,disease by developmental or physiological process,MONDO:0700096,human disease
+Preterm birth with acute chorioamnionitis,MONDO:0700096,human disease,MONDO:0000001,disease
+Stage I breast carcinoma,MONDO:0004989,breast carcinoma,MONDO:0007254,breast cancer
+Stage I breast carcinoma,MONDO:0007254,breast cancer,MONDO:0021100,breast neoplasm
+Stage I breast carcinoma,MONDO:0021100,breast neoplasm,MONDO:0002657,breast disorder
+Stage I breast carcinoma,MONDO:0002657,breast disorder,MONDO:7770006,disease by body system or component
+Stage I breast carcinoma,MONDO:7770006,disease by body system or component,MONDO:0700096,human disease
+Stage I breast carcinoma,MONDO:0700096,human disease,MONDO:0000001,disease
+Subacute sclerosing panencephalitis,MONDO:0009835,subacute sclerosing panencephalitis,MONDO:0006009,viral encephalitis
+Subacute sclerosing panencephalitis,MONDO:0006009,viral encephalitis,MONDO:0020067,infectious encephalitis
+Subacute sclerosing panencephalitis,MONDO:0020067,infectious encephalitis,MONDO:0019956,encephalitis
+Subacute sclerosing panencephalitis,MONDO:0019956,encephalitis,MONDO:0020683,acute disease
+Subacute sclerosing panencephalitis,MONDO:0020683,acute disease,MONDO:0700096,human disease
+Subacute sclerosing panencephalitis,MONDO:0700096,human disease,MONDO:0000001,disease
+Triple-negative breast cancer,MONDO:0005494,triple-negative breast carcinoma,MONDO:0000616,progesterone-receptor negative breast cancer
+Triple-negative breast cancer,MONDO:0000616,progesterone-receptor negative breast cancer,MONDO:0006116,breast carcinoma by gene expression profile
+Triple-negative breast cancer,MONDO:0006116,breast carcinoma by gene expression profile,MONDO:0004989,breast carcinoma
+Triple-negative breast cancer,MONDO:0004989,breast carcinoma,MONDO:0007254,breast cancer
+Triple-negative breast cancer,MONDO:0007254,breast cancer,MONDO:0021100,breast neoplasm
+Triple-negative breast cancer,MONDO:0021100,breast neoplasm,MONDO:0002657,breast disorder
+Triple-negative breast cancer,MONDO:0002657,breast disorder,MONDO:7770006,disease by body system or component
+Triple-negative breast cancer,MONDO:7770006,disease by body system or component,MONDO:0700096,human disease
+Triple-negative breast cancer,MONDO:0700096,human disease,MONDO:0000001,disease

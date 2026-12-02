@@ -1,46 +1,19 @@
-name: mir548-systems-analysis
-
+# Observed preparation environment; not a tested reproducibility lock.
+name: mir548-revision-candidate
 channels:
-  - conda-forge
-  - defaults
-
+- conda-forge
 dependencies:
-  # Core Python
-  - python=3.12
-
-  # Data manipulation
-  - numpy
-  - pandas
-
-  # Statistics
-  - scipy
-
-  # Visualization
-  - matplotlib
-  - seaborn
-
-  # Network analysis
-  - networkx
-
-  # Machine learning and clustering
-  - scikit-learn
-
-  # Bioinformatics
-  - biopython
-
-  # Excel support
-  - openpyxl
-
-  # Jupyter ecosystem
-  - jupyter
-  - notebook
-
-  # Utilities
-  - pyyaml
-
-  # Pip dependencies
-  - pip
-
-  - pip:
-      - umap-learn
-      - upsetplot
+- python=3.12
+- pip
+- pip:
+  - numpy==2.3.5
+  - pandas==2.2.3
+  - scipy==1.17.0
+  - matplotlib==3.10.8
+  - biopython==1.86
+  - networkx==3.6.1
+  - lxml==6.1.1
+  - cairosvg==2.8.2
+  - pillow==12.3.0
+  - openpyxl==3.1.5
+  - pyyaml==6.0.3

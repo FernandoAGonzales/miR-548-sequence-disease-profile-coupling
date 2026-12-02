@@ -1,0 +1,7 @@
+Dataset,Records,Distinct,Columns,Min nt,Max nt,Gap cells,Gap fraction,Internal-gap records,100% occupancy,≥95% occupancy,≥80% occupancy,Informative sites,Informative ≥80%,Source FASTA
+3p_accessions,53,51,35,18,23,725,0.3908355795148248,51,5,12,20,17,15,release23.1_3p_accessions_MEGA.fas
+3p_unique,51,51,35,18,23,699,0.3915966386554622,49,5,12,20,17,15,release23.1_3p_unique_MEGA.fas
+5p_accessions,59,54,41,18,23,1182,0.4886316659776767,0,0,9,19,17,14,release23.1_5p_accessions_MEGA.fas
+5p_unique,54,54,41,18,23,1083,0.489159891598916,0,0,9,19,16,13,release23.1_5p_unique_MEGA.fas
+all_accessions,112,105,44,18,23,2561,0.5196834415584416,90,0,10,19,24,17,release23.1_all_accessions_MEGA.fas
+all_unique,105,105,43,18,23,2298,0.5089700996677741,100,0,9,20,27,18,release23.1_all_unique_MEGA.fas

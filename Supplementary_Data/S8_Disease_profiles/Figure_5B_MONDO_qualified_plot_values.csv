@@ -1,0 +1,19 @@
+Tree ID,Breast cancer,Colorectal cancer,Esophageal adenocarcinoma,Esophageal squamous cell carcinoma,Hepatocellular carcinoma,Pancreatic carcinoma,Endometrial carcinoma,Ovarian carcinoma,Hypopharyngeal squamous cell carcinoma,Laryngeal squamous cell carcinoma,Nasopharyngeal carcinoma,Lung adenocarcinoma,Papillary thyroid carcinoma,Astrocytoma WHO II–IV,Multiple myeloma,Chronic hepatitis B infection,Hepatitis C virus infection,Subacute sclerosing panencephalitis,Acute pancreatitis,Mesangial proliferative glomerulonephritis,Myasthenia gravis with thymic hyperplasia
+release23.1_all_SEQ050,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+release23.1_all_SEQ086,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+release23.1_all_SEQ088,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+release23.1_all_SEQ063,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+release23.1_all_SEQ003,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+release23.1_all_SEQ041,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+release23.1_all_SEQ103,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+release23.1_all_SEQ026,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+release23.1_all_SEQ037,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+release23.1_all_SEQ020,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+release23.1_all_SEQ036,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+release23.1_all_SEQ095,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0
+release23.1_all_SEQ038,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+release23.1_all_SEQ034,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+release23.1_all_SEQ031,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0
+release23.1_all_SEQ011,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+release23.1_all_SEQ044,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+release23.1_all_SEQ084,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
