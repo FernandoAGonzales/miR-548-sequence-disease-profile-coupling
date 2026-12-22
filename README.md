@@ -14,6 +14,6 @@ The mature inventory remains 112 accessions and 105 distinct sequences. Fresh Pu
 
 The qualified 153 pairwise comparisons had 143 binary phenotype dissimilarities equal to 1 and only five distinct distances; MONDO graded anchor distances had 136 distinct values and none exactly 1. Qualified whole-sequence unrestricted permutation Kendall tau-b 0.0478 (p=0.6120) and MONDO-anchor semantic Spearman -0.0249 (p=0.8631). No evidence of robust association is not evidence of independence.
 
-AI assistance was used for screening/extraction proposals, code development, editorial preparation and graphical work; scientific eligibility is recorded in the curated decision ledgers. Numerical analyses use the archived inputs and scripts. For full disclosure see the final manuscript.
+Scientific eligibility decisions are recorded in the curated evidence ledgers. Numerical analyses use the archived inputs and scripts.
 
 Original source files and third-party publications are not redistributed. Original research data and software follow the existing project licenses (see LICENSE and LICENSE-DATA.md). The earlier release remains available and is not overwritten.
