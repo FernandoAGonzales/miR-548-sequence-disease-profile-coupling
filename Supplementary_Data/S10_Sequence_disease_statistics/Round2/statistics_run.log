@@ -1,0 +1,53 @@
+Qualified_v58 granular done
+Qualified_v58 anchor done
+Qualified_v58 exact done
+Expanded_v58 granular done
+Expanded_v58 anchor done
+Expanded_v58 exact done
+Expanded_higher_support granular done
+Expanded_higher_support anchor done
+Expanded_higher_support exact done
+Expanded_broad granular done
+Expanded_broad anchor done
+Expanded_broad exact done
+               scenario resolution            method          permutation  tips    effect      p  BH_q_alternative_family  distinct_disease_distances  pairs_distance_one
+          Qualified_v58   granular Spearman baseline         Unrestricted    18  0.056123 0.6180                      NaN                           5                 143
+          Qualified_v58   granular     Kendall tau-b         Unrestricted    18  0.047822 0.6120                 0.849600                           5                 143
+          Qualified_v58   granular       Overlap AUC         Unrestricted    18  0.569231 0.5977                 0.849600                           5                 143
+          Qualified_v58   granular Spearman baseline Within annotated arm    18  0.056123 0.6453                      NaN                           5                 143
+          Qualified_v58   granular     Kendall tau-b Within annotated arm    18  0.047822 0.6372                 0.849600                           5                 143
+          Qualified_v58   granular       Overlap AUC Within annotated arm    18  0.569231 0.6327                 0.849600                           5                 143
+          Qualified_v58     anchor Semantic Spearman         Unrestricted    18 -0.024866 0.8631                 0.890942                         136                   0
+          Qualified_v58     anchor Semantic Spearman Within annotated arm    18 -0.024866 0.8962                 0.896200                         136                   0
+          Qualified_v58      exact Semantic Spearman         Unrestricted    17 -0.037435 0.7926                 0.890942                         123                   0
+          Qualified_v58      exact Semantic Spearman Within annotated arm    17 -0.037435 0.7913                 0.890942                         123                   0
+           Expanded_v58   granular Spearman baseline         Unrestricted    29 -0.084757 0.2316                      NaN                          11                 368
+           Expanded_v58   granular     Kendall tau-b         Unrestricted    29 -0.070149 0.2330                 0.549200                          11                 368
+           Expanded_v58   granular       Overlap AUC         Unrestricted    29  0.411721 0.2120                 0.549200                          11                 368
+           Expanded_v58   granular Spearman baseline Within annotated arm    29 -0.084757 0.2474                      NaN                          11                 368
+           Expanded_v58   granular     Kendall tau-b Within annotated arm    29 -0.070149 0.2493                 0.549200                          11                 368
+           Expanded_v58   granular       Overlap AUC Within annotated arm    29  0.411721 0.2268                 0.549200                          11                 368
+           Expanded_v58     anchor Semantic Spearman         Unrestricted    29 -0.145346 0.1505                 0.549200                         269                   0
+           Expanded_v58     anchor Semantic Spearman Within annotated arm    29 -0.145346 0.0940                 0.549200                         269                   0
+           Expanded_v58      exact Semantic Spearman         Unrestricted    20 -0.160114 0.2378                 0.549200                         157                   0
+           Expanded_v58      exact Semantic Spearman Within annotated arm    20 -0.160114 0.1602                 0.549200                         157                   0
+Expanded_higher_support   granular Spearman baseline         Unrestricted    35 -0.059983 0.2772                      NaN                          11                 548
+Expanded_higher_support   granular     Kendall tau-b         Unrestricted    35 -0.050165 0.2746                 0.549200                          11                 548
+Expanded_higher_support   granular       Overlap AUC         Unrestricted    35  0.433161 0.2588                 0.549200                          11                 548
+Expanded_higher_support   granular Spearman baseline Within annotated arm    35 -0.059983 0.1959                      NaN                          11                 548
+Expanded_higher_support   granular     Kendall tau-b Within annotated arm    35 -0.050165 0.1927                 0.549200                          11                 548
+Expanded_higher_support   granular       Overlap AUC Within annotated arm    35  0.433161 0.1808                 0.549200                          11                 548
+Expanded_higher_support     anchor Semantic Spearman         Unrestricted    35 -0.110937 0.1723                 0.549200                         521                   0
+Expanded_higher_support     anchor Semantic Spearman Within annotated arm    35 -0.110937 0.1347                 0.549200                         521                   0
+Expanded_higher_support      exact Semantic Spearman         Unrestricted    26 -0.101823 0.3337                 0.593244                         310                   0
+Expanded_higher_support      exact Semantic Spearman Within annotated arm    26 -0.101823 0.3107                 0.584847                         310                   0
+         Expanded_broad   granular Spearman baseline         Unrestricted    37 -0.012647 0.8447                      NaN                          17                 590
+         Expanded_broad   granular     Kendall tau-b         Unrestricted    37 -0.010709 0.8407                 0.890942                          17                 590
+         Expanded_broad   granular       Overlap AUC         Unrestricted    37  0.486508 0.8224                 0.890942                          17                 590
+         Expanded_broad   granular Spearman baseline Within annotated arm    37 -0.012647 0.8361                      NaN                          17                 590
+         Expanded_broad   granular     Kendall tau-b Within annotated arm    37 -0.010709 0.8314                 0.890942                          17                 590
+         Expanded_broad   granular       Overlap AUC Within annotated arm    37  0.486508 0.8102                 0.890942                          17                 590
+         Expanded_broad     anchor Semantic Spearman         Unrestricted    37 -0.096165 0.2307                 0.549200                         594                   0
+         Expanded_broad     anchor Semantic Spearman Within annotated arm    37 -0.096165 0.1925                 0.549200                         594                   0
+         Expanded_broad      exact Semantic Spearman         Unrestricted    30 -0.060792 0.5407                 0.849600                         403                   0
+         Expanded_broad      exact Semantic Spearman Within annotated arm    30 -0.060792 0.5241                 0.849600                         403                   0

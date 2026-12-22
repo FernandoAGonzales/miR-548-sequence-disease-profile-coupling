@@ -1,0 +1,41 @@
+{
+  "HMDD_release": "2023.07",
+  "retrieval_date": "2026-12-11",
+  "raw_records": 53553,
+  "raw_columns": [
+    "code",
+    "PMID",
+    "miRNA",
+    "disease",
+    "description"
+  ],
+  "missing_field_values": 0,
+  "exact_duplicate_rows": 0,
+  "identifier_regex": "hsa-mir-548[a-z]*(?:-[0-9]+)?(?:-[35]p)?",
+  "description_regex": "(?<!\\w)(?:hsa[\\s-]*)?(?:mirna|microrna|mirn|mir)[\\s-]*548(?![0-9])",
+  "identifier_records": 151,
+  "identifier_unique_PMIDs": 127,
+  "identifier_unique_labels": 35,
+  "additional_description_records": 158,
+  "additional_description_PMIDs": 42,
+  "additional_description_only_PMIDs": 5,
+  "additional_description_only_records": 12,
+  "numeric_prefix_flag_records": 4,
+  "numeric_prefix_flag_PMIDs": 3,
+  "numeric_prefix_flag_PMIDs_outside_HMDD_union": [
+    "35625525"
+  ],
+  "numeric_prefix_flag_PMIDs_outside_PubMed": [],
+  "HMDD_union_PMIDs": 132,
+  "PubMed_unique_PMIDs": 575,
+  "overlap": 132,
+  "HMDD_only_PMIDs": 0,
+  "PubMed_only_PMIDs": 443,
+  "combined_unique_PMIDs": 575,
+  "HMDD_previous_status": {
+    "EXCLUDED_IN_PREVIOUS_BIBLIOGRAPHY": 5,
+    "RETAINED_IN_PREVIOUS_BIBLIOGRAPHY": 91,
+    "UNMATCHED": 36
+  },
+  "screening": "PENDING; no eligibility changes"
+}

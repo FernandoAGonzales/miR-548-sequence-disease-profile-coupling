@@ -1,0 +1,17 @@
+scenario,resolution,source_key_rows,reconciled_granular_keys,occupied_sequences,columns,positive_cells,pairs,pairs_no_overlap,distinct_distances
+Qualified_v58,granular,27,27,18,21,27,153,143,5
+Qualified_v58,broad,27,27,18,4,21,153,55,4
+Qualified_v58,exact,27,27,17,18,24,136,126,3
+Qualified_v58,anchor,27,27,18,21,27,153,143,5
+Expanded_v58,granular,56,56,29,36,56,406,368,11
+Expanded_v58,broad,56,56,29,4,39,406,146,6
+Expanded_v58,exact,56,56,20,25,42,190,158,9
+Expanded_v58,anchor,56,56,29,34,56,406,365,11
+Expanded_higher_support,granular,80,80,35,51,80,595,548,11
+Expanded_higher_support,broad,80,80,35,8,56,595,268,11
+Expanded_higher_support,exact,80,80,26,36,60,325,287,11
+Expanded_higher_support,anchor,80,80,35,49,80,595,545,11
+Expanded_broad,granular,96,96,37,56,96,666,590,17
+Expanded_broad,broad,96,96,37,10,68,666,306,11
+Expanded_broad,exact,96,96,30,41,75,435,369,16
+Expanded_broad,anchor,96,96,37,54,96,666,587,17

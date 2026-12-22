@@ -1,0 +1,3 @@
+# Figures
+
+These six analytical PNGs are extracted byte-for-byte from the final Round 2 manuscript. Figure 4, 5A, 5B and 6 are unchanged from the prior revision; Figures 7 and 8 have new graded-distance and sensitivity analyses. Vector PDF/SVG versions of the updated 7 and 8 are in `Supplementary_Data/S10_Sequence_disease_statistics/Round2/`. Figure 2/3 display counts are provided here and the full source table in S1; the anatomical artwork and Figure 1 are omitted pending redistribution rights. The author-approved graphical abstract is a separate journal submission asset, excluded from the public computational release pending specific disclosure/permission review.

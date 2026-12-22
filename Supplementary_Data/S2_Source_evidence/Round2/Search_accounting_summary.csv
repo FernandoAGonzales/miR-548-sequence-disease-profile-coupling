@@ -1,0 +1,45 @@
+﻿stage,metric,count,unit,qualification
+retrieval,PubMed retrieved,575,PMIDs,
+retrieval,HMDD unique candidate PMIDs,132,PMIDs,
+retrieval,Cross-database duplicate PMIDs,132,PMIDs,
+retrieval,Unique retrieved,575,PMIDs,
+retrieval,Advanced (initial screening only),526,PMIDs,
+exclusive retrieval strata,Title/abstract exclusion confirmed,49,PMIDs,All 49 individual initial-screening dispositions confirmed by author on 2026-12-21; no full-text eligibility inference
+exclusive retrieval strata,Previously retained bibliography (not new assessment),135,PMIDs,
+exclusive retrieval strata,Previously excluded bibliography (retain audit only),5,PMIDs,
+exclusive retrieval strata,Main-source or partial-source assessed,78,PMIDs,
+exclusive retrieval strata,Abstract-only assessed; full text unavailable,2,PMIDs,
+exclusive retrieval strata,Priority queue deferred; not full-text assessed,79,PMIDs,
+exclusive retrieval strata,Other advanced candidate; not newly source-assessed,227,PMIDs,
+author-confirmed screening exclusions,TA01,6,PMIDs,Confirmed on 2026-12-21
+author-confirmed screening exclusions,TA02,10,PMIDs,Confirmed on 2026-12-21
+author-confirmed screening exclusions,TA03,15,PMIDs,Confirmed on 2026-12-21
+author-confirmed screening exclusions,TA04,18,PMIDs,Confirmed on 2026-12-21
+exclusive assessed-source roles,No proposed addition to selected key inventories; retain scope/negative/hold findings in ledger,47,PMIDs,
+exclusive assessed-source roles,New higher-support conditional and/or main reporter candidate,23,PMIDs,
+exclusive assessed-source roles,New exploratory clinical candidate only,5,PMIDs,
+exclusive assessed-source roles,Support for existing clinical/reporter key; no new key,2,PMIDs,
+exclusive assessed-source roles,Separate regional site-deletion reporter candidate,1,PMIDs,
+baseline source links,qualified baseline association rows,31,bibliographic references,"Source links on selected entries, not independently verified supporting studies"
+baseline source links,qualified baseline association rows — in fresh retrieval,30,PMIDs,
+baseline source links,qualified baseline association rows — not retrieved,1,historical references,
+baseline source links,expanded baseline association rows,55,bibliographic references,"Source links on selected entries, not independently verified supporting studies"
+baseline source links,expanded baseline association rows — in fresh retrieval,52,PMIDs,
+baseline source links,expanded baseline association rows — not retrieved,3,historical references,
+baseline source links,baseline main reporter rows,29,bibliographic references,"Source links on selected entries, not independently verified supporting studies"
+baseline source links,baseline main reporter rows — in fresh retrieval,29,PMIDs,
+baseline source links,baseline main reporter rows — not retrieved,0,historical references,
+baseline source links,expanded baseline and main reporters (union),68,bibliographic references,"Source links on selected entries, not independently verified supporting studies"
+baseline source links,expanded baseline and main reporters (union) — in fresh retrieval,65,PMIDs,
+baseline source links,expanded baseline and main reporters (union) — not retrieved,3,historical references,
+new proposed source links,higher-support clinical,20,PMIDs,Not final scientific inclusion
+new proposed source links,broad clinical,25,PMIDs,Not final scientific inclusion
+new proposed source links,main reporter,10,PMIDs,Not final scientific inclusion
+new proposed source links,all site disruption,11,PMIDs,Not final scientific inclusion
+new proposed source links,higher-support clinical or main reporter,23,PMIDs,Not final scientific inclusion
+new proposed source links,broad clinical or main reporter,28,PMIDs,Not final scientific inclusion
+new proposed source links,broad clinical or all site disruption,29,PMIDs,Not final scientific inclusion
+new proposed source links,existing-key support only,2,PMIDs,Not final scientific inclusion
+historical bibliography,"previously retained, not retrieved",30,references,
+historical bibliography,"previously excluded, not retrieved",1,references,
+additional source leads,"outside fresh retrieval, separate from previous bibliography",2,PMIDs,Context/assay or shared-cohort reassessment; no new selected key

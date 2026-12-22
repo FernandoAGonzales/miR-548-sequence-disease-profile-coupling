@@ -1,0 +1,27 @@
+scenario,descriptive_category,source_key_rows
+Qualified_v58,Autoimmune,1
+Qualified_v58,Cancer,20
+Qualified_v58,Infectious,4
+Qualified_v58,Inflammatory,2
+Expanded_v58,Autoimmune,1
+Expanded_v58,Cancer,38
+Expanded_v58,Infectious,7
+Expanded_v58,Inflammatory,10
+Expanded_higher_support,Autoimmune,8
+Expanded_higher_support,Cancer,45
+Expanded_higher_support,Cardiovascular/cerebrovascular,1
+Expanded_higher_support,Infectious,8
+Expanded_higher_support,Inflammatory,11
+Expanded_higher_support,Metabolic/endocrine,2
+Expanded_higher_support,Musculoskeletal,3
+Expanded_higher_support,Transplant/alloimmune,2
+Expanded_broad,Autoimmune,8
+Expanded_broad,Cancer,49
+Expanded_broad,Cardiovascular/cerebrovascular,7
+Expanded_broad,Infectious,9
+Expanded_broad,Inflammatory,12
+Expanded_broad,Metabolic/endocrine,4
+Expanded_broad,Musculoskeletal,3
+Expanded_broad,Neurological,1
+Expanded_broad,Other neoplastic,1
+Expanded_broad,Transplant/alloimmune,2

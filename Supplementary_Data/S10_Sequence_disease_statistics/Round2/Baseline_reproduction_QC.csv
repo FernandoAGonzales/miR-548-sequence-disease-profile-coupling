@@ -1,0 +1,9 @@
+scenario,resolution,baseline_cellwise_match,n_rows,n_columns,positive_cells
+Qualified_v58,granular,PASS,105,21,27
+Qualified_v58,broad,PASS,105,4,21
+Qualified_v58,exact,PASS,105,18,24
+Qualified_v58,anchor,PASS,105,21,27
+Expanded_v58,granular,PASS,105,36,56
+Expanded_v58,broad,PASS,105,4,39
+Expanded_v58,exact,PASS,105,25,42
+Expanded_v58,anchor,PASS,105,34,56

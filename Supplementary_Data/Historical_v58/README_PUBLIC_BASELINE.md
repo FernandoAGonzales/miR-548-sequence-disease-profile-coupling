@@ -1,0 +1,3 @@
+# Historical snapshot for baseline numerical reproduction
+
+The baseline data-only ZIP was built from the original first-round submitted supplement (SHA-256 of original container: 5e03d959286b33c4d26fde6b394b44992349039369bae6014fb3b9b9273eb031). Only the original submitted Supplementary_Methods_and_Results.docx was omitted; every remaining ZIP entry is byte-identical to that in the original archive. Its original FILE_INDEX.csv and README are retained as source provenance and describe the original snapshot, including that omitted document. The enclosing current public FILE_INDEX.csv describes the actual current package. The data-only ZIP is used by the portable Round 2 scripts. This snapshot is not the current expanded analysis.

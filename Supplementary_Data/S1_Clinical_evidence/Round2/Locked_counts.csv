@@ -1,0 +1,5 @@
+scenario,clinical_keys,qualified,conditional,occupied_sequences,phenotypes,clinical_source_links,main_reporter_keys,reporter_source_links,clinical_or_reporter_source_links
+Qualified,27,27,0,18,21,31,31,29,46
+Submitted expanded,56,27,29,29,36,55,31,29,68
+Updated expanded,80,27,53,35,51,75,43,39,91
+Broader sensitivity,96,27,69,37,56,80,43,39,96

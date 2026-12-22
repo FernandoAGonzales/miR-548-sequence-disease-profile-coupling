@@ -1,0 +1,31 @@
+check,result,detail
+qualified,PASS,27 unique relationships; 18 sequences; 21 reconciled phenotypes
+expanded_v58,PASS,56 unique relationships; 29 sequences; 36 reconciled phenotypes
+expanded_higher_support,PASS,80 unique relationships; 35 sequences; 51 reconciled phenotypes
+expanded_broad,PASS,96 unique relationships; 37 sequences; 56 reconciled phenotypes
+qualified cancer split,PASS,"20 cancer, 7 other"
+expanded_higher_support cancer split,PASS,"45 cancer, 35 other"
+expanded_broad cancer split,PASS,"49 cancer, 47 other"
+Fresh retrieval,PASS,575 unique PMIDs
+Author confirmation,PASS,49 unique confirmed exclusion decisions
+Exclusion reasons,PASS,6/10/15/18
+Disjoint retrieval accounting,PASS,49 excluded; 526 advanced; 306 unassessed
+Master excludes exactly approved IDs,PASS,All 49 IDs match
+Figures 2 and 3 counts,PASS,Counts match all tiers
+Qualified_v58 Spearman baseline granular,PASS,effect 0.0561; p 0.618; 5 distances; 143 distance 1
+Qualified_v58 Kendall tau-b granular,PASS,effect 0.0478; p 0.612; 5 distances; 143 distance 1
+Qualified_v58 Semantic Spearman anchor,PASS,effect -0.0249; p 0.8631; 136 distances; 0 distance 1
+Qualified_v58 Semantic Spearman exact,PASS,effect -0.0374; p 0.7926; 123 distances; 0 distance 1
+Expanded_higher_support Semantic Spearman anchor,PASS,effect -0.1109; p 0.1723; 521 distances; 0 distance 1
+Expanded_broad Semantic Spearman anchor,PASS,effect -0.0962; p 0.2307; 594 distances; 0 distance 1
+Alternative correction,PASS,32 tests; min q 0.5492
+Binary correction,PASS,"48 original, 48 new; min new q 0.6348"
+Bibliography,PASS,194 unique numbered references; 191 unique DOI
+Evidence source links,PASS,"147 links, all current reference IDs valid"
+Reporter table QC,PASS,43 Table 1 entries verified
+Archived reproduction test,PASS,"54 matrix, result and permutation-output checks passed in earlier rerun"
+Supplement ZIP CRC and manifest,PASS,"246 files, including 245 indexed and hash-verified entries"
+Clean/highlighted content equality,PASS,Body and table text identical; highlighting only
+No internal comments or tracked changes,PASS,"Clean copy has no internal comments, tracked edits, or highlights"
+Figure count and reporter rows,PASS,Nine figure panels; 43 reporter rows plus header
+Figure byte preservation,PASS,All embedded media unchanged from approved manuscript
